@@ -1,0 +1,11 @@
+.env
+**/.env
+cache/
+**/cache/
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+node_modules/
+shots/
+*.log

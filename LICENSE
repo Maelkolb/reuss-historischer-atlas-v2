@@ -1,0 +1,107 @@
+Dual Licence — Reuss 1870 Historical GIS Atlas v2
+=================================================
+
+This repository is dual-licensed:
+
+1. Source code (scripts/, site/js/, site/css/, site/index.html, tools/) is
+   licensed under the MIT Licence below.
+2. Compiled spatial datasets, historical reconstructions, shaded-relief
+   imagery, and documentation (data/, geo/, site/data/, site/img/, README.md,
+   ARCHITECTURE_V2.md, DESIGN.md) are licensed under the Creative Commons
+   Attribution 4.0 International Licence (CC BY 4.0), subject to the
+   underlying third-party data licences listed in Section 3.
+
+
+1. MIT Licence (Code)
+---------------------
+
+Copyright (c) 2026 Maelkolb
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+2. Creative Commons Attribution 4.0 International (Data & Documentation)
+------------------------------------------------------------------------
+
+Copyright (c) 2026 Maelkolb
+
+Unless stated otherwise below, the original spatial reconstructions, curated
+attribute tables, raster hillshade derivatives, and prose in this repository
+are made available under the Creative Commons Attribution 4.0 International
+Licence (CC BY 4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, provide a link to the
+licence, and indicate if changes were made.
+
+
+3. Third-Party Sources, Attributions, and Vendored Components
+-------------------------------------------------------------
+
+Primary historical text
+- Georg Brückner, Volks- und Landeskunde des Fürstenthums Reuß j. L.,
+  Gera: Fr. Eugen Köhler, 1870. Public Domain. Digitised copy: Bayerische
+  Staatsbibliothek (BSB München).
+- Thuringia Digital Edition (page-level transcription and persistent URLs):
+  https://maelkolb.github.io/Thuringia-digital-edition/
+
+Elevation and relief
+- AWS Terrain Tiles (Mapzen Terrarium DEM, zoom level 11, ~45 m resolution),
+  assembled from open public-domain and openly licensed elevation sources
+  (SRTM, GMTED, NED, ETOPO1, ArcticDEM, EU-DEM, and national datasets).
+  https://registry.opendata.aws/terrain-tiles/
+
+OpenStreetMap
+- Historical Ortsteil/Gemarkung reference boundaries, woodland polygons,
+  rivers, and ponds derived from © OpenStreetMap contributors, licensed under
+  the Open Database Licence (ODbL 1.0):
+  https://www.openstreetmap.org/copyright
+
+Official German spatial and statistical open data
+- Bundesamt für Kartographie und Geodäsie (BKG):
+  * TopPlusOpen WMTS (web_grau), © Bundesamt für Kartographie und Geodäsie
+    (https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/Datenquellen_TopPlusOpen.html)
+  * VG250-EW WFS (municipal boundaries and official Destatis population figures,
+    reference date 31 December 2025)
+  * DLM250 WFS (motorways objart_42003_l, railways objart_42014_l, reservoirs
+    objart_44006_f)
+  Source: © GeoBasis-DE / BKG (2025), Data licence Germany – attribution –
+  Version 2.0 (dl-de/by-2-0): https://www.govdata.de/dl-de/by-2-0
+- Bundesamt für Naturschutz (BfN) & Thüringer Landesamt für Umwelt, Bergbau
+  und Naturschutz (TLUBN):
+  * BfN Schutzgebiete WFS (Naturparke, Naturschutzgebiete, FFH / Natura 2000),
+    dl-de/by-2-0
+  * BfN Red Lists and TLUBN / DBBW wildlife monitoring summaries (2024/2025)
+
+Modern climate and linked identifiers
+- Open-Meteo Historical Weather API (ECMWF ERA5 reanalysis daily series,
+  1991–2020 climate normals), licensed under CC BY 4.0 using Copernicus
+  Climate Change Service (C3S) ERA5 data.
+  https://open-meteo.com/en/docs/historical-weather-api
+- Wikidata (P439 Amtlicher Gemeindeschlüssel, P1082 population cross-check),
+  licensed under CC0 1.0 Universal: https://www.wikidata.org/
+
+Vendored front-end libraries and typefaces (site/vendor/)
+- Leaflet 1.9.4, Copyright (c) 2010–2023 Volodymyr Agafonkin,
+  BSD 2-Clause Licence: https://leafletjs.com/
+- Source Serif 4 (Adobe), Source Sans 3 (Adobe), and IBM Plex Mono (IBM),
+  licensed under the SIL Open Font Licence 1.1 (see
+  site/vendor/fonts/OFL-source-serif.txt).

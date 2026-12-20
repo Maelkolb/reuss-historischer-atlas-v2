@@ -1,0 +1,20 @@
+{
+  "light_url": "img/hillshade_light.webp",
+  "dark_url": "img/hillshade_dark.webp",
+  "bounds": [
+    [
+      50.249839,
+      11.199875
+    ],
+    [
+      51.050028,
+      12.400131
+    ]
+  ],
+  "width": 1320,
+  "height": 1388,
+  "zoom": 11,
+  "projection": "EPSG:3857",
+  "illumination": "Multi-directional Swiss Schummerung (NW 315° 55%, WNW 285° 25%, N 355° 20%, z=2.2x)",
+  "attribution": "AWS Terrain Tiles (Mapzen Terrarium DEM z=11, ~45 m)"
+}

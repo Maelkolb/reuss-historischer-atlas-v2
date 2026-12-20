@@ -1,0 +1,354 @@
+{
+  "generated_at": "2026-12-20T00:23:48Z",
+  "mode": "full",
+  "using_highres_geo": true,
+  "has_modern_data": true,
+  "status": "PASS",
+  "checks": {
+    "invalid_geometries_after_fix": 0,
+    "broken_place_id_refs": 0,
+    "invalid_edition_urls": 0,
+    "out_of_bounds_coords": 0,
+    "nan_count": 0,
+    "brueckner_census_parity": true,
+    "brueckner_1867_totals": {
+      "Gera": 38147,
+      "Schleiz": 27368,
+      "Lobenstein-Ebersdorf": 22359
+    },
+    "missing_modern_provenance": 0,
+    "geojson_exports_count": 13,
+    "plates_count": 9,
+    "bundle_json_mb": 6.428,
+    "bundle_js_mb": 6.428,
+    "bundle_under_6_5mb": true
+  },
+  "topology_checks": {
+    "sym_diff_territories_1870_km2": 0.01,
+    "sym_diff_justizaemter_1870_km2": 0.01,
+    "sym_diff_parochien_1870_km2": 0.0028
+  },
+  "counts": {
+    "villages_fluren": 177,
+    "places_total": 269,
+    "territories": 5,
+    "justizaemter": 8,
+    "parochien": 70,
+    "forstreviere": 26,
+    "forest_organic_polygons": 26,
+    "geology_zones": 8,
+    "dialect_zones": 3,
+    "contours_50m": 12,
+    "thematic_features": 2455,
+    "historical_events": 1111,
+    "wuestungen": 41,
+    "cited_pages": 393,
+    "plates": 9,
+    "shape_sources": {
+      "osm_subdivided": 75,
+      "hydro_voronoi": 26,
+      "osm_ortsteil": 76
+    },
+    "point_layers": {
+      "elevation_peaks": 257,
+      "climate_stations": 9,
+      "flora_fauna": 158,
+      "crops_estates": 78,
+      "livestock_ponds": 118,
+      "mining_hammers": 51,
+      "industry_mills": 145,
+      "institutions_monuments": 381,
+      "wuestungen_sagen": 147,
+      "historical_events": 1111
+    },
+    "modern": {
+      "climate_stations": 9,
+      "nature_polygons": 26,
+      "wildlife_species": 12,
+      "population_municipalities": 29,
+      "economy_corridors": 23,
+      "economy_sites": 16
+    }
+  },
+  "geometry_layers": [
+    {
+      "layer": "fluren_1870",
+      "feature_count": 177,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "territories_1870",
+      "feature_count": 5,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "justizaemter_1870",
+      "feature_count": 8,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "parochien_1870",
+      "feature_count": 70,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "geology_1870",
+      "feature_count": 8,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "forests_organic_1870",
+      "feature_count": 26,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "dialect_zones_1870",
+      "feature_count": 3,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "contours_50m",
+      "feature_count": 12,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "relief_contours",
+      "feature_count": 6,
+      "invalid_before_fix": 1,
+      "invalid_after_fix": 0,
+      "repaired": 1,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "rivers",
+      "feature_count": 47,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "ponds",
+      "feature_count": 220,
+      "invalid_before_fix": 4,
+      "invalid_after_fix": 0,
+      "repaired": 4,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "watershed_divide",
+      "feature_count": 2,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "transport_1870",
+      "feature_count": 13,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "dialect_isoglosses",
+      "feature_count": 4,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "modern_nature_reservoirs",
+      "feature_count": 26,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "modern_transport",
+      "feature_count": 23,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    }
+  ],
+  "geojson_exports_bytes": {
+    "fluren_1870_organic.geojson": 674411,
+    "territories_1870.geojson": 107713,
+    "justizaemter_1870.geojson": 131105,
+    "parochien_1870.geojson": 315512,
+    "geology_1870.geojson": 163618,
+    "forests_organic_1870.geojson": 342724,
+    "dialect_zones_1870.geojson": 105837,
+    "contours_50m.geojson": 224983,
+    "rivers_watershed.geojson": 145706,
+    "transport_1870.geojson": 12642,
+    "thematic_points.geojson": 2432753,
+    "modern_nature_reservoirs.geojson": 55269,
+    "modern_transport.geojson": 33568
+  },
+  "correlations_summary": [
+    {
+      "id": "elev_vs_first_mention",
+      "n": 180,
+      "r": 0.069,
+      "rho": 0.0491,
+      "p_value": 0.3573,
+      "slope": 0.081307,
+      "intercept": 1367.4084,
+      "group_stats": null
+    },
+    {
+      "id": "elev_vs_pop_1867",
+      "n": 180,
+      "r": -0.0265,
+      "rho": 0.304,
+      "p_value": 0.7242,
+      "slope": -0.246467,
+      "intercept": 585.8327,
+      "group_stats": null
+    },
+    {
+      "id": "elev_vs_pop_density",
+      "n": 176,
+      "r": -0.132,
+      "rho": -0.1781,
+      "p_value": 0.08064,
+      "slope": -0.604799,
+      "intercept": 383.2822,
+      "group_stats": null
+    },
+    {
+      "id": "elev_vs_pop_growth",
+      "n": 151,
+      "r": -0.0035,
+      "rho": -0.1506,
+      "p_value": 0.9663,
+      "slope": -0.007502,
+      "intercept": 278.7672,
+      "group_stats": null
+    },
+    {
+      "id": "elev_vs_toponym",
+      "n": 179,
+      "r": 0.3431,
+      "rho": 0.3555,
+      "p_value": 2.578e-06,
+      "slope": 0.001426,
+      "intercept": 1.0425,
+      "group_stats": [
+        {
+          "id": "slavic",
+          "rank": 1,
+          "label_de": "Slawisch (-itz, -schütz, -a)",
+          "label_en": "Slavic (-itz, -schütz, -a)",
+          "count": 81,
+          "mean_elev_m": 341.9,
+          "median_elev_m": 282.0,
+          "min_elev_m": 175.0,
+          "max_elev_m": 628.0
+        },
+        {
+          "id": "german_old",
+          "rank": 2,
+          "label_de": "Altdeutsch (-dorf, -bach, -berg)",
+          "label_en": "Old German (-dorf, -bach, -berg)",
+          "count": 89,
+          "mean_elev_m": 419.1,
+          "median_elev_m": 430.0,
+          "min_elev_m": 182.0,
+          "max_elev_m": 697.0
+        },
+        {
+          "id": "german_clearing",
+          "rank": 3,
+          "label_de": "Rodungsnamen (-grün, -reuth, -rode)",
+          "label_en": "Clearing (-grün, -reuth, -rode)",
+          "count": 9,
+          "mean_elev_m": 522.0,
+          "median_elev_m": 555.0,
+          "min_elev_m": 278.0,
+          "max_elev_m": 588.0
+        }
+      ]
+    },
+    {
+      "id": "elev_vs_livestock",
+      "n": 172,
+      "r": -0.3176,
+      "rho": -0.2301,
+      "p_value": 2.178e-05,
+      "slope": -0.285902,
+      "intercept": 291.4636,
+      "group_stats": null
+    },
+    {
+      "id": "pop_1867_vs_modern",
+      "n": 29,
+      "r": 0.969,
+      "rho": 0.9167,
+      "p_value": 6.294e-18,
+      "slope": 3.049908,
+      "intercept": -3373.3755,
+      "group_stats": null
+    },
+    {
+      "id": "elev_vs_warming_delta",
+      "n": 9,
+      "r": -0.2852,
+      "rho": -0.4268,
+      "p_value": 0.4569,
+      "slope": -0.001753,
+      "intercept": 1.3091,
+      "group_stats": null
+    }
+  ],
+  "broken_place_refs_sample": [],
+  "invalid_urls_sample": [],
+  "out_of_bounds_sample": [],
+  "missing_modern_provenance_sample": []
+}

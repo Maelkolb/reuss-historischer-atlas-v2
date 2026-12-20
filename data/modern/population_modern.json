@@ -1,0 +1,2524 @@
+{
+  "meta": {
+    "generated_at": "2026-12-20T00:16:56.624686+00:00",
+    "historical_source": "Georg Brückner (1870), Volkszählung 3. Dezember 1867 (Part II Gazetteer & pp. 411–412, 573, 708)",
+    "modern_source": "BKG VG250-EW WFS (© GeoBasis-DE / BKG; official Destatis population Stand 31.12.2025), cross-verified via Wikidata P1082 & P439",
+    "modern_reference_date": "2025-12-31",
+    "municipality_count": 29,
+    "external_seat_merger_count": 11,
+    "reuss_1870_places_covered": 184,
+    "wikidata_exact_matches": 40,
+    "methodology_de": "Alle 184 historischen Wohnplätze von Reuß j. L. (1867) wurden geometrisch per Punkt-in-Polygon ihrer heutigen BKG-VG250-EW-Gemeinde (Stand 31.12.2025) zugeordnet. Die 29 Kern-Gemeinden mit historischem Reuß-j.-L.-Hauptort bilden den Hauptvergleich (`population_compare`), wobei sowohl die Summe aller eingemeindeten 1870er Reuß-Orte (`pop_1867`) als auch der Kernort (`pop_1867_core`) ausgewiesen werden. 11 weitere Gemeinden, deren Hauptort 1870 außerhalb von Reuß j. L. lag (z. B. Zeulenroda-Triebes, Gefell, Remptendorf, Münchenbernsdorf, Lehesten), sind getrennt unter `external_seat_mergers` dokumentiert, um Gebietsreform-Verzerrungen auszuschließen.",
+    "methodology_en": "All 184 historic 1870 Reuß j. L. settlements were spatially joined to their modern BKG VG250-EW municipality (official Destatis population as of 31 Dec 2025). The 29 municipalities whose historic core lay within Reuß j. L. form `population_compare`, reporting both the combined 1867 sum of all incorporated Reuß villages (`pop_1867`) and the core town (`pop_1867_core`). Eleven neighbouring municipalities whose 1870 seats lay outside Reuß j. L. (e.g. Zeulenroda-Triebes, Gefell, Remptendorf, Münchenbernsdorf, Lehesten) are documented separately in `external_seat_mergers` to avoid amalgamation distortion."
+  },
+  "population_compare": [
+    {
+      "place_id": "gera",
+      "name": "Gera",
+      "core_name_1870": "Gera",
+      "modern_municipality_name": "Gera",
+      "modern_status": "Stadt",
+      "ags": "16052000",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.88029,
+      "lon": 12.08187,
+      "pop_1867": 29810,
+      "pop_1867_matched_sum": 29810,
+      "pop_1867_core": 16283,
+      "pop_modern": 95162,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 152.18,
+      "change_pct": 219.2,
+      "change_core_pct": 484.4,
+      "incorporated_1870_count": 53,
+      "incorporated_1870_places": [
+        "gera",
+        "untermhaus",
+        "langenberg",
+        "grossaga",
+        "frankenthal",
+        "zwoetzen",
+        "pforten",
+        "leumnitz",
+        "debschwitz",
+        "duerrenebersdorf",
+        "soellmnitz",
+        "cuba",
+        "kaimberg",
+        "tinz",
+        "steinbruecken",
+        "dorna",
+        "poeppeln",
+        "roben",
+        "kleinaga",
+        "trebnitz",
+        "windischenbernsdorf",
+        "rubitz",
+        "scheubengrobsdorf",
+        "hermsdorf",
+        "kleinfalke",
+        "wuestfalke",
+        "lessen",
+        "wernsdorf",
+        "lusan",
+        "ernsee",
+        "weissig",
+        "thieschitz",
+        "oberroeppisch",
+        "stublach",
+        "rusitz",
+        "kretzschwitz",
+        "laasen",
+        "bieblach",
+        "zschippern",
+        "reichenbach",
+        "zeulsdorf",
+        "seeligenstaedt",
+        "negis",
+        "otticha",
+        "milbitz",
+        "langengrobsdorf",
+        "collis",
+        "gorlitzsch",
+        "roschitz",
+        "chemische-fabrik",
+        "osterstein",
+        "goldener-kranich",
+        "lauenhain"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "gera",
+          "name": "Gera",
+          "pop_1867": 16283
+        },
+        {
+          "place_id": "untermhaus",
+          "name": "Untermhaus",
+          "pop_1867": 1731
+        },
+        {
+          "place_id": "langenberg",
+          "name": "Langenberg",
+          "pop_1867": 1453
+        },
+        {
+          "place_id": "grossaga",
+          "name": "Großaga",
+          "pop_1867": 723
+        },
+        {
+          "place_id": "frankenthal",
+          "name": "Frankenthal",
+          "pop_1867": 689
+        },
+        {
+          "place_id": "zwoetzen",
+          "name": "Zwötzen",
+          "pop_1867": 551
+        },
+        {
+          "place_id": "pforten",
+          "name": "Pforten",
+          "pop_1867": 549
+        },
+        {
+          "place_id": "leumnitz",
+          "name": "Leumnitz",
+          "pop_1867": 387
+        },
+        {
+          "place_id": "debschwitz",
+          "name": "Debschwitz",
+          "pop_1867": 374
+        },
+        {
+          "place_id": "duerrenebersdorf",
+          "name": "Dürrenebersdorf",
+          "pop_1867": 345
+        },
+        {
+          "place_id": "soellmnitz",
+          "name": "Söllmnitz",
+          "pop_1867": 342
+        },
+        {
+          "place_id": "cuba",
+          "name": "Cuba",
+          "pop_1867": 328
+        },
+        {
+          "place_id": "kaimberg",
+          "name": "Kaimberg",
+          "pop_1867": 319
+        },
+        {
+          "place_id": "tinz",
+          "name": "Tinz",
+          "pop_1867": 315
+        },
+        {
+          "place_id": "steinbruecken",
+          "name": "Steinbrücken",
+          "pop_1867": 314
+        },
+        {
+          "place_id": "dorna",
+          "name": "Dorna",
+          "pop_1867": 285
+        },
+        {
+          "place_id": "poeppeln",
+          "name": "Pöppeln",
+          "pop_1867": 280
+        },
+        {
+          "place_id": "roben",
+          "name": "Roben",
+          "pop_1867": 279
+        },
+        {
+          "place_id": "kleinaga",
+          "name": "Kleinaga",
+          "pop_1867": 267
+        },
+        {
+          "place_id": "trebnitz",
+          "name": "Trebnitz",
+          "pop_1867": 256
+        },
+        {
+          "place_id": "windischenbernsdorf",
+          "name": "Windischenbernsdorf",
+          "pop_1867": 254
+        },
+        {
+          "place_id": "rubitz",
+          "name": "Rubitz",
+          "pop_1867": 225
+        },
+        {
+          "place_id": "scheubengrobsdorf",
+          "name": "Scheubengrobsdorf",
+          "pop_1867": 221
+        },
+        {
+          "place_id": "hermsdorf",
+          "name": "Hermsdorf",
+          "pop_1867": 199
+        },
+        {
+          "place_id": "kleinfalke",
+          "name": "Kleinfalke",
+          "pop_1867": 181
+        },
+        {
+          "place_id": "wuestfalke",
+          "name": "Wüstfalke",
+          "pop_1867": 176
+        },
+        {
+          "place_id": "lessen",
+          "name": "Lessen",
+          "pop_1867": 163
+        },
+        {
+          "place_id": "wernsdorf",
+          "name": "Wernsdorf",
+          "pop_1867": 161
+        },
+        {
+          "place_id": "lusan",
+          "name": "Lusan",
+          "pop_1867": 140
+        },
+        {
+          "place_id": "ernsee",
+          "name": "Ernsee",
+          "pop_1867": 136
+        },
+        {
+          "place_id": "weissig",
+          "name": "Weißig",
+          "pop_1867": 130
+        },
+        {
+          "place_id": "thieschitz",
+          "name": "Thieschitz",
+          "pop_1867": 129
+        },
+        {
+          "place_id": "oberroeppisch",
+          "name": "Oberröppisch",
+          "pop_1867": 128
+        },
+        {
+          "place_id": "stublach",
+          "name": "Stublach",
+          "pop_1867": 126
+        },
+        {
+          "place_id": "rusitz",
+          "name": "Rusitz",
+          "pop_1867": 124
+        },
+        {
+          "place_id": "kretzschwitz",
+          "name": "Kretzschwitz",
+          "pop_1867": 123
+        },
+        {
+          "place_id": "laasen",
+          "name": "Laasen",
+          "pop_1867": 119
+        },
+        {
+          "place_id": "bieblach",
+          "name": "Bieblach",
+          "pop_1867": 109
+        },
+        {
+          "place_id": "zschippern",
+          "name": "Zschippern",
+          "pop_1867": 107
+        },
+        {
+          "place_id": "reichenbach",
+          "name": "Reichenbach",
+          "pop_1867": 105
+        },
+        {
+          "place_id": "zeulsdorf",
+          "name": "Zeulsdorf",
+          "pop_1867": 95
+        },
+        {
+          "place_id": "seeligenstaedt",
+          "name": "Seeligenstädt",
+          "pop_1867": 95
+        },
+        {
+          "place_id": "negis",
+          "name": "Negis",
+          "pop_1867": 93
+        },
+        {
+          "place_id": "otticha",
+          "name": "Otticha",
+          "pop_1867": 85
+        },
+        {
+          "place_id": "milbitz",
+          "name": "Milbitz",
+          "pop_1867": 81
+        },
+        {
+          "place_id": "langengrobsdorf",
+          "name": "Langengrobsdorf",
+          "pop_1867": 77
+        },
+        {
+          "place_id": "collis",
+          "name": "Collis",
+          "pop_1867": 76
+        },
+        {
+          "place_id": "gorlitzsch",
+          "name": "Gorlitzsch",
+          "pop_1867": 36
+        },
+        {
+          "place_id": "roschitz",
+          "name": "Roschitz",
+          "pop_1867": 32
+        },
+        {
+          "place_id": "chemische-fabrik",
+          "name": "Chemische Fabrik",
+          "pop_1867": 14
+        },
+        {
+          "place_id": "osterstein",
+          "name": "Osterstein",
+          "pop_1867": null
+        },
+        {
+          "place_id": "goldener-kranich",
+          "name": "Goldener Kranich",
+          "pop_1867": null
+        },
+        {
+          "place_id": "lauenhain",
+          "name": "Lauenhain",
+          "pop_1867": null
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Massive Eingemeindungen (1892–1994): Modernes Gera (95.162 Ew.. 152.18 km²) umfasst 53 historische 1870er Reuß-j.-L.-Orte (u. a. Untermhaus. Debschwitz. Zwötzen. Pforten. Langenberg. Bieblach. Tinz. Frankenthal. Großaga) mit zusammen 29.810 Ew. (1867; Kernstadt Gera 1867: 16.283) sowie mehrere 1870 nicht-reußische Orte (u. a. Röpsen. Liebschwitz. Lusan). Wachstum vs. kombiniertes Reuß-Gebiet: +219.2 % (vs. Kernstadt: +484.4 %).",
+      "note_en": "Major 20th-century incorporations (1892–1994): modern Gera (95,162 inh., 152.18 km²) encompasses 53 historic 1870 Reuß j. L. places (incl. Untermhaus, Debschwitz, Zwötzen, Pforten, Langenberg, Bieblach, Tinz, Frankenthal, Großaga) totalling 29,810 in 1867 (walled town core: 16,283), plus several non-Reuß villages (e.g. former enclave Röpsen, Liebschwitz). Growth vs. combined Reuß footprint: +219.2% (vs. core town: +484.4%).",
+      "source_hist_page": "428",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/428.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q3750",
+      "wikidata_pop_cross_check": 95162
+    },
+    {
+      "place_id": "schleiz",
+      "name": "Schleiz",
+      "core_name_1870": "Schleiz",
+      "modern_municipality_name": "Schleiz",
+      "modern_status": "Stadt",
+      "ags": "16075098",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.57866,
+      "lon": 11.81024,
+      "pop_1867": 7082,
+      "pop_1867_matched_sum": 7082,
+      "pop_1867_core": 4953,
+      "pop_modern": 8336,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 108.21,
+      "change_pct": 17.7,
+      "change_core_pct": 68.3,
+      "incorporated_1870_count": 5,
+      "incorporated_1870_places": [
+        "schleiz",
+        "oschitz",
+        "oberboehmsdorf",
+        "graefenwarth",
+        "loessau"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "schleiz",
+          "name": "Schleiz",
+          "pop_1867": 4953
+        },
+        {
+          "place_id": "oschitz",
+          "name": "Oschitz",
+          "pop_1867": 754
+        },
+        {
+          "place_id": "oberboehmsdorf",
+          "name": "Oberböhmsdorf",
+          "pop_1867": 682
+        },
+        {
+          "place_id": "graefenwarth",
+          "name": "Gräfenwarth",
+          "pop_1867": 387
+        },
+        {
+          "place_id": "loessau",
+          "name": "Lössau",
+          "pop_1867": 306
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Stadt Schleiz (8.336 Ew.. 108.21 km²) vereint 5 historische Reuß-j.-L.-Orte (u. a. Oschitz. Oberböhmsdorf. Gräfenwarth. Lössau) mit zusammen 7.082 Ew. (1867; Kernort Schleiz 1867: 4.953). Veränderung vs. Reuß-Bestand: +17.7 %.",
+      "note_en": "Municipal amalgamations: modern Schleiz (8,336 inh., 108.21 km²) incorporates 5 historic 1870 Reuß j. L. places (incl. Oschitz, Oberböhmsdorf, Gräfenwarth, Lössau) totalling 7,082 in 1867 (core Schleiz: 4,953). Change vs. combined 1867 Reuß territory: +17.7%.",
+      "source_hist_page": "579",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/579.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q506738",
+      "wikidata_pop_cross_check": 8336
+    },
+    {
+      "place_id": "lobenstein",
+      "name": "Bad Lobenstein",
+      "core_name_1870": "Lobenstein",
+      "modern_municipality_name": "Bad Lobenstein",
+      "modern_status": "Stadt",
+      "ags": "16075062",
+      "state_code": "TH",
+      "landestheil": "Lobenstein-Ebersdorf",
+      "lat": 50.45223,
+      "lon": 11.6393,
+      "pop_1867": 5209,
+      "pop_1867_matched_sum": 5209,
+      "pop_1867_core": 2843,
+      "pop_modern": 5412,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 48.92,
+      "change_pct": 3.9,
+      "change_core_pct": 90.4,
+      "incorporated_1870_count": 6,
+      "incorporated_1870_places": [
+        "lobenstein",
+        "saaldorf",
+        "lichtenbrunn",
+        "helmsgruen",
+        "unterlemnitz",
+        "oberlemnitz"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "lobenstein",
+          "name": "Lobenstein",
+          "pop_1867": 2843
+        },
+        {
+          "place_id": "saaldorf",
+          "name": "Saaldorf",
+          "pop_1867": 831
+        },
+        {
+          "place_id": "lichtenbrunn",
+          "name": "Lichtenbrunn",
+          "pop_1867": 469
+        },
+        {
+          "place_id": "helmsgruen",
+          "name": "Helmsgrün",
+          "pop_1867": 456
+        },
+        {
+          "place_id": "unterlemnitz",
+          "name": "Unterlemnitz",
+          "pop_1867": 372
+        },
+        {
+          "place_id": "oberlemnitz",
+          "name": "Oberlemnitz",
+          "pop_1867": 238
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Stadt Bad Lobenstein (5.412 Ew.. 48.92 km²) vereint 6 historische Reuß-j.-L.-Orte (u. a. Saaldorf. Lichtenbrunn. Helmsgrün. Unterlemnitz. Oberlemnitz) mit zusammen 5.209 Ew. (1867; Kernort Lobenstein 1867: 2.843). Veränderung vs. Reuß-Bestand: +3.9 %.",
+      "note_en": "Municipal amalgamations: modern Bad Lobenstein (5,412 inh., 48.92 km²) incorporates 6 historic 1870 Reuß j. L. places (incl. Saaldorf, Lichtenbrunn, Helmsgrün, Unterlemnitz, Oberlemnitz) totalling 5,209 in 1867 (core Lobenstein: 2,843). Change vs. combined 1867 Reuß territory: +3.9%.",
+      "source_hist_page": "713",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/713.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q505656",
+      "wikidata_pop_cross_check": 5412
+    },
+    {
+      "place_id": "langenwetzendorf",
+      "name": "Langenwetzendorf",
+      "core_name_1870": "Langenwetzendorf",
+      "modern_municipality_name": "Langenwetzendorf",
+      "modern_status": "Gemeinde",
+      "ags": "16076039",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.67884,
+      "lon": 12.09407,
+      "pop_1867": 2696,
+      "pop_1867_matched_sum": 2696,
+      "pop_1867_core": 2135,
+      "pop_modern": 3885,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 58.41,
+      "change_pct": 44.1,
+      "change_core_pct": 82.0,
+      "incorporated_1870_count": 4,
+      "incorporated_1870_places": [
+        "langenwetzendorf",
+        "goettendorf",
+        "neuaergerniss",
+        "hirschbach"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "langenwetzendorf",
+          "name": "Langenwetzendorf",
+          "pop_1867": 2135
+        },
+        {
+          "place_id": "goettendorf",
+          "name": "Göttendorf",
+          "pop_1867": 287
+        },
+        {
+          "place_id": "neuaergerniss",
+          "name": "Neuärgerniß",
+          "pop_1867": 175
+        },
+        {
+          "place_id": "hirschbach",
+          "name": "Hirschbach",
+          "pop_1867": 99
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Langenwetzendorf (3.885 Ew.. 58.41 km²) vereint 4 historische Reuß-j.-L.-Orte (u. a. Göttendorf. Neuärgerniß. Hirschbach) mit zusammen 2.696 Ew. (1867; Kernort Langenwetzendorf 1867: 2.135). Veränderung vs. Reuß-Bestand: +44.1 %. Vereinzelt auch kleinere ehemals nicht-reußische Nachbarorte einbezogen.",
+      "note_en": "Municipal amalgamations: modern Langenwetzendorf (3,885 inh., 58.41 km²) incorporates 4 historic 1870 Reuß j. L. places (incl. Göttendorf, Neuärgerniß, Hirschbach) totalling 2,696 in 1867 (core Langenwetzendorf: 2,135). Change vs. combined 1867 Reuß territory: +44.1%. Also includes a small number of adjoining formerly non-Reuß villages.",
+      "source_hist_page": "642",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/642.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q538924",
+      "wikidata_pop_cross_check": 3885
+    },
+    {
+      "place_id": "koestritz",
+      "name": "Bad Köstritz",
+      "core_name_1870": "Köstritz",
+      "modern_municipality_name": "Bad Köstritz",
+      "modern_status": "Stadt",
+      "ags": "16076003",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.93032,
+      "lon": 12.01005,
+      "pop_1867": 2364,
+      "pop_1867_matched_sum": 2364,
+      "pop_1867_core": 1524,
+      "pop_modern": 3680,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 20.34,
+      "change_pct": 55.7,
+      "change_core_pct": 141.5,
+      "incorporated_1870_count": 8,
+      "incorporated_1870_places": [
+        "koestritz",
+        "pohlitz",
+        "hartmannsdorf",
+        "gleina",
+        "duerrenberg",
+        "heinrichshall",
+        "eleonorenthal",
+        "koestritzer-bahnhof"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "koestritz",
+          "name": "Köstritz",
+          "pop_1867": 1524
+        },
+        {
+          "place_id": "pohlitz",
+          "name": "Pohlitz",
+          "pop_1867": 345
+        },
+        {
+          "place_id": "hartmannsdorf",
+          "name": "Hartmannsdorf",
+          "pop_1867": 274
+        },
+        {
+          "place_id": "gleina",
+          "name": "Gleina",
+          "pop_1867": 147
+        },
+        {
+          "place_id": "duerrenberg",
+          "name": "Dürrenberg",
+          "pop_1867": 24
+        },
+        {
+          "place_id": "heinrichshall",
+          "name": "Heinrichshall",
+          "pop_1867": 23
+        },
+        {
+          "place_id": "eleonorenthal",
+          "name": "Eleonorenthal",
+          "pop_1867": 14
+        },
+        {
+          "place_id": "koestritzer-bahnhof",
+          "name": "Köstritzer Bahnhof",
+          "pop_1867": 13
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Stadt Bad Köstritz (3.680 Ew.. 20.34 km²) vereint 8 historische Reuß-j.-L.-Orte (u. a. Pohlitz. Hartmannsdorf. Gleina. Dürrenberg. Heinrichshall. Eleonorenthal. Köstritzer Bahnhof) mit zusammen 2.364 Ew. (1867; Kernort Köstritz 1867: 1.524). Veränderung vs. Reuß-Bestand: +55.7 %.",
+      "note_en": "Municipal amalgamations: modern Bad Köstritz (3,680 inh., 20.34 km²) incorporates 8 historic 1870 Reuß j. L. places (incl. Pohlitz, Hartmannsdorf, Gleina, Dürrenberg, Heinrichshall, Eleonorenthal, Köstritzer Bahnhof) totalling 2,364 in 1867 (core Köstritz: 1,524). Change vs. combined 1867 Reuß territory: +55.7%.",
+      "source_hist_page": "494",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/494.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q4431",
+      "wikidata_pop_cross_check": 3680
+    },
+    {
+      "place_id": "harra",
+      "name": "Rosenthal am Rennsteig (Harra)",
+      "core_name_1870": "Harra",
+      "modern_municipality_name": "Rosenthal am Rennsteig",
+      "modern_status": "Gemeinde",
+      "ags": "16075136",
+      "state_code": "TH",
+      "landestheil": "Lobenstein-Ebersdorf",
+      "lat": 50.41796,
+      "lon": 11.68282,
+      "pop_1867": 3246,
+      "pop_1867_matched_sum": 3246,
+      "pop_1867_core": 814,
+      "pop_modern": 3610,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 56.49,
+      "change_pct": 11.2,
+      "change_core_pct": 343.5,
+      "incorporated_1870_count": 9,
+      "incorporated_1870_places": [
+        "harra",
+        "neundorf-lobenstein",
+        "pottiga",
+        "schlegel",
+        "lerchenhuegel",
+        "pirk",
+        "kiessling",
+        "seibis",
+        "blankenstein"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "harra",
+          "name": "Harra",
+          "pop_1867": 814
+        },
+        {
+          "place_id": "neundorf-lobenstein",
+          "name": "Neundorf",
+          "pop_1867": 670
+        },
+        {
+          "place_id": "pottiga",
+          "name": "Pottiga",
+          "pop_1867": 463
+        },
+        {
+          "place_id": "schlegel",
+          "name": "Schlegel",
+          "pop_1867": 335
+        },
+        {
+          "place_id": "lerchenhuegel",
+          "name": "Lerchenhügel",
+          "pop_1867": 211
+        },
+        {
+          "place_id": "pirk",
+          "name": "Pirk",
+          "pop_1867": 207
+        },
+        {
+          "place_id": "kiessling",
+          "name": "Kießling",
+          "pop_1867": 190
+        },
+        {
+          "place_id": "seibis",
+          "name": "Seibis",
+          "pop_1867": 189
+        },
+        {
+          "place_id": "blankenstein",
+          "name": "Blankenstein",
+          "pop_1867": 167
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Rosenthal am Rennsteig (3.610 Ew.. 56.49 km²) vereint 9 historische Reuß-j.-L.-Orte (u. a. Neundorf. Pottiga. Schlegel. Lerchenhügel. Pirk. Kießling. Seibis. Blankenstein) mit zusammen 3.246 Ew. (1867; Kernort Harra 1867: 814). Veränderung vs. Reuß-Bestand: +11.2 %. Vereinzelt auch kleinere ehemals nicht-reußische Nachbarorte einbezogen.",
+      "note_en": "Municipal amalgamations: modern Rosenthal am Rennsteig (3,610 inh., 56.49 km²) incorporates 9 historic 1870 Reuß j. L. places (incl. Neundorf, Pottiga, Schlegel, Lerchenhügel, Pirk, Kießling, Seibis, Blankenstein) totalling 3,246 in 1867 (core Harra: 814). Change vs. combined 1867 Reuß territory: +11.2%. Also includes a small number of adjoining formerly non-Reuß villages.",
+      "source_hist_page": "786",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/786.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q59775093",
+      "wikidata_pop_cross_check": 3610
+    },
+    {
+      "place_id": "kraftsdorf",
+      "name": "Kraftsdorf",
+      "core_name_1870": "Kraftsdorf",
+      "modern_municipality_name": "Kraftsdorf",
+      "modern_status": "Gemeinde",
+      "ags": "16076089",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.87574,
+      "lon": 11.92944,
+      "pop_1867": 2894,
+      "pop_1867_matched_sum": 2894,
+      "pop_1867_core": 553,
+      "pop_modern": 3594,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 41.24,
+      "change_pct": 24.2,
+      "change_core_pct": 549.9,
+      "incorporated_1870_count": 10,
+      "incorporated_1870_places": [
+        "kraftsdorf",
+        "ruedersdorf",
+        "harpersdorf",
+        "niederndorf",
+        "kaltenborn",
+        "toeppeln",
+        "stuebnitz",
+        "muehlsdorf",
+        "poersdorf",
+        "gruena"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "kraftsdorf",
+          "name": "Kraftsdorf",
+          "pop_1867": 553
+        },
+        {
+          "place_id": "ruedersdorf",
+          "name": "Rüdersdorf",
+          "pop_1867": 512
+        },
+        {
+          "place_id": "harpersdorf",
+          "name": "Harpersdorf",
+          "pop_1867": 412
+        },
+        {
+          "place_id": "niederndorf",
+          "name": "Niederndorf",
+          "pop_1867": 269
+        },
+        {
+          "place_id": "kaltenborn",
+          "name": "Kaltenborn",
+          "pop_1867": 245
+        },
+        {
+          "place_id": "toeppeln",
+          "name": "Töppeln",
+          "pop_1867": 244
+        },
+        {
+          "place_id": "stuebnitz",
+          "name": "Stübnitz",
+          "pop_1867": 216
+        },
+        {
+          "place_id": "muehlsdorf",
+          "name": "Mühlsdorf",
+          "pop_1867": 176
+        },
+        {
+          "place_id": "poersdorf",
+          "name": "Pörsdorf",
+          "pop_1867": 138
+        },
+        {
+          "place_id": "gruena",
+          "name": "Grüna",
+          "pop_1867": 129
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Kraftsdorf (3.594 Ew.. 41.24 km²) vereint 10 historische Reuß-j.-L.-Orte (u. a. Rüdersdorf. Harpersdorf. Niederndorf. Kaltenborn. Töppeln. Stübnitz. Mühlsdorf. Pörsdorf +1 weitere) mit zusammen 2.894 Ew. (1867; Kernort Kraftsdorf 1867: 553). Veränderung vs. Reuß-Bestand: +24.2 %.",
+      "note_en": "Municipal amalgamations: modern Kraftsdorf (3,594 inh., 41.24 km²) incorporates 10 historic 1870 Reuß j. L. places (incl. Rüdersdorf, Harpersdorf, Niederndorf, Kaltenborn, Töppeln, Stübnitz, Mühlsdorf, Pörsdorf +1 more) totalling 2,894 in 1867 (core Kraftsdorf: 553). Change vs. combined 1867 Reuß territory: +24.2%.",
+      "source_hist_page": "487",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/487.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q630313",
+      "wikidata_pop_cross_check": 3594
+    },
+    {
+      "place_id": "tanna",
+      "name": "Tanna",
+      "core_name_1870": "Tanna",
+      "modern_municipality_name": "Tanna",
+      "modern_status": "Stadt",
+      "ags": "16075132",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.4946,
+      "lon": 11.85725,
+      "pop_1867": 5546,
+      "pop_1867_matched_sum": 5546,
+      "pop_1867_core": 1801,
+      "pop_modern": 3261,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 87.35,
+      "change_pct": -41.2,
+      "change_core_pct": 81.1,
+      "incorporated_1870_count": 13,
+      "incorporated_1870_places": [
+        "tanna",
+        "unterkoskau",
+        "zollgruen",
+        "mielesdorf",
+        "seubtendorf",
+        "schilbach",
+        "kuensdorf",
+        "stelzen",
+        "rothenacker",
+        "frankendorf",
+        "willersdorf",
+        "spielmes",
+        "oberkoskau"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "tanna",
+          "name": "Tanna",
+          "pop_1867": 1801
+        },
+        {
+          "place_id": "unterkoskau",
+          "name": "Unterkoskau",
+          "pop_1867": 482
+        },
+        {
+          "place_id": "zollgruen",
+          "name": "Zollgrün",
+          "pop_1867": 457
+        },
+        {
+          "place_id": "mielesdorf",
+          "name": "Mielesdorf",
+          "pop_1867": 426
+        },
+        {
+          "place_id": "seubtendorf",
+          "name": "Seubtendorf",
+          "pop_1867": 379
+        },
+        {
+          "place_id": "schilbach",
+          "name": "Schilbach",
+          "pop_1867": 336
+        },
+        {
+          "place_id": "kuensdorf",
+          "name": "Künsdorf",
+          "pop_1867": 327
+        },
+        {
+          "place_id": "stelzen",
+          "name": "Stelzen",
+          "pop_1867": 325
+        },
+        {
+          "place_id": "rothenacker",
+          "name": "Rothenacker",
+          "pop_1867": 265
+        },
+        {
+          "place_id": "frankendorf",
+          "name": "Frankendorf",
+          "pop_1867": 245
+        },
+        {
+          "place_id": "willersdorf",
+          "name": "Willersdorf",
+          "pop_1867": 212
+        },
+        {
+          "place_id": "spielmes",
+          "name": "Spielmes",
+          "pop_1867": 154
+        },
+        {
+          "place_id": "oberkoskau",
+          "name": "Oberkoskau",
+          "pop_1867": 137
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Stadt Tanna (3.261 Ew.. 87.35 km²) vereint 13 historische Reuß-j.-L.-Orte (u. a. Unterkoskau. Zollgrün. Mielesdorf. Seubtendorf. Schilbach. Künsdorf. Stelzen. Rothenacker +4 weitere) mit zusammen 5.546 Ew. (1867; Kernort Tanna 1867: 1.801). Veränderung vs. Reuß-Bestand: -41.2 %.",
+      "note_en": "Municipal amalgamations: modern Tanna (3,261 inh., 87.35 km²) incorporates 13 historic 1870 Reuß j. L. places (incl. Unterkoskau, Zollgrün, Mielesdorf, Seubtendorf, Schilbach, Künsdorf, Stelzen, Rothenacker +4 more) totalling 5,546 in 1867 (core Tanna: 1,801). Change vs. combined 1867 Reuß territory: -41.2%.",
+      "source_hist_page": "684",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/684.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q706897",
+      "wikidata_pop_cross_check": 3261
+    },
+    {
+      "place_id": "saalburg",
+      "name": "Saalburg-Ebersdorf",
+      "core_name_1870": "Saalburg",
+      "modern_municipality_name": "Saalburg-Ebersdorf",
+      "modern_status": "Stadt",
+      "ags": "16075135",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.50241,
+      "lon": 11.73176,
+      "pop_1867": 3500,
+      "pop_1867_matched_sum": 3500,
+      "pop_1867_core": 1214,
+      "pop_modern": 3199,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 72.05,
+      "change_pct": -8.6,
+      "change_core_pct": 163.5,
+      "incorporated_1870_count": 7,
+      "incorporated_1870_places": [
+        "saalburg",
+        "ebersdorf",
+        "schoenbrunn",
+        "kulm",
+        "wernsdorf-schleiz",
+        "poeritzsch",
+        "raila"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "saalburg",
+          "name": "Saalburg",
+          "pop_1867": 1214
+        },
+        {
+          "place_id": "ebersdorf",
+          "name": "Ebersdorf",
+          "pop_1867": 1008
+        },
+        {
+          "place_id": "schoenbrunn",
+          "name": "Schönbrunn",
+          "pop_1867": 561
+        },
+        {
+          "place_id": "kulm",
+          "name": "Kulm",
+          "pop_1867": 233
+        },
+        {
+          "place_id": "wernsdorf-schleiz",
+          "name": "Wernsdorf",
+          "pop_1867": 174
+        },
+        {
+          "place_id": "poeritzsch",
+          "name": "Pöritzsch",
+          "pop_1867": 163
+        },
+        {
+          "place_id": "raila",
+          "name": "Raila",
+          "pop_1867": 147
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Stadt Saalburg-Ebersdorf (3.199 Ew.. 72.05 km²) vereint 7 historische Reuß-j.-L.-Orte (u. a. Ebersdorf. Schönbrunn. Kulm. Wernsdorf. Pöritzsch. Raila) mit zusammen 3.500 Ew. (1867; Kernort Saalburg 1867: 1.214). Veränderung vs. Reuß-Bestand: -8.6 %.",
+      "note_en": "Municipal amalgamations: modern Saalburg-Ebersdorf (3,199 inh., 72.05 km²) incorporates 7 historic 1870 Reuß j. L. places (incl. Ebersdorf, Schönbrunn, Kulm, Wernsdorf, Pöritzsch, Raila) totalling 3,500 in 1867 (core Saalburg: 1,214). Change vs. combined 1867 Reuß territory: -8.6%.",
+      "source_hist_page": "662",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/662.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q518398",
+      "wikidata_pop_cross_check": 3199
+    },
+    {
+      "place_id": "wurzbach",
+      "name": "Wurzbach",
+      "core_name_1870": "Wurzbach",
+      "modern_municipality_name": "Wurzbach",
+      "modern_status": "Stadt",
+      "ags": "16075133",
+      "state_code": "TH",
+      "landestheil": "Lobenstein-Ebersdorf",
+      "lat": 50.46357,
+      "lon": 11.53779,
+      "pop_1867": 4273,
+      "pop_1867_matched_sum": 4273,
+      "pop_1867_core": 1861,
+      "pop_modern": 2814,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 72.32,
+      "change_pct": -34.1,
+      "change_core_pct": 51.2,
+      "incorporated_1870_count": 7,
+      "incorporated_1870_places": [
+        "wurzbach",
+        "heinersdorf",
+        "ossla",
+        "titschendorf",
+        "grumbach",
+        "weitisberga",
+        "duerrenbach"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "wurzbach",
+          "name": "Wurzbach",
+          "pop_1867": 1861
+        },
+        {
+          "place_id": "heinersdorf",
+          "name": "Heinersdorf",
+          "pop_1867": 605
+        },
+        {
+          "place_id": "ossla",
+          "name": "Oßla",
+          "pop_1867": 532
+        },
+        {
+          "place_id": "titschendorf",
+          "name": "Titschendorf",
+          "pop_1867": 466
+        },
+        {
+          "place_id": "grumbach",
+          "name": "Grumbach",
+          "pop_1867": 420
+        },
+        {
+          "place_id": "weitisberga",
+          "name": "Weitisberga",
+          "pop_1867": 265
+        },
+        {
+          "place_id": "duerrenbach",
+          "name": "Dürrenbach",
+          "pop_1867": 124
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Stadt Wurzbach (2.814 Ew.. 72.32 km²) vereint 7 historische Reuß-j.-L.-Orte (u. a. Heinersdorf. Oßla. Titschendorf. Grumbach. Weitisberga. Dürrenbach) mit zusammen 4.273 Ew. (1867; Kernort Wurzbach 1867: 1.861). Veränderung vs. Reuß-Bestand: -34.1 %.",
+      "note_en": "Municipal amalgamations: modern Wurzbach (2,814 inh., 72.32 km²) incorporates 7 historic 1870 Reuß j. L. places (incl. Heinersdorf, Oßla, Titschendorf, Grumbach, Weitisberga, Dürrenbach) totalling 4,273 in 1867 (core Wurzbach: 1,861). Change vs. combined 1867 Reuß territory: -34.1%.",
+      "source_hist_page": "766",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/766.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q530139",
+      "wikidata_pop_cross_check": 2814
+    },
+    {
+      "place_id": "hirschberg",
+      "name": "Hirschberg",
+      "core_name_1870": "Hirschberg",
+      "modern_municipality_name": "Hirschberg",
+      "modern_status": "Stadt",
+      "ags": "16075046",
+      "state_code": "TH",
+      "landestheil": "Lobenstein-Ebersdorf",
+      "lat": 50.40538,
+      "lon": 11.81829,
+      "pop_1867": 2943,
+      "pop_1867_matched_sum": 2943,
+      "pop_1867_core": 1828,
+      "pop_modern": 2047,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 24.13,
+      "change_pct": -30.4,
+      "change_core_pct": 12.0,
+      "incorporated_1870_count": 4,
+      "incorporated_1870_places": [
+        "hirschberg",
+        "goeritz",
+        "venzka",
+        "ullersreuth"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "hirschberg",
+          "name": "Hirschberg",
+          "pop_1867": 1828
+        },
+        {
+          "place_id": "goeritz",
+          "name": "Göritz",
+          "pop_1867": 527
+        },
+        {
+          "place_id": "venzka",
+          "name": "Venzka",
+          "pop_1867": 311
+        },
+        {
+          "place_id": "ullersreuth",
+          "name": "Ullersreuth",
+          "pop_1867": 277
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Stadt Hirschberg (2.047 Ew.. 24.13 km²) vereint 4 historische Reuß-j.-L.-Orte (u. a. Göritz. Venzka. Ullersreuth) mit zusammen 2.943 Ew. (1867; Kernort Hirschberg 1867: 1.828). Veränderung vs. Reuß-Bestand: -30.4 %.",
+      "note_en": "Municipal amalgamations: modern Hirschberg (2,047 inh., 24.13 km²) incorporates 4 historic 1870 Reuß j. L. places (incl. Göritz, Venzka, Ullersreuth) totalling 2,943 in 1867 (core Hirschberg: 1,828). Change vs. combined 1867 Reuß territory: -30.4%.",
+      "source_hist_page": "809",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/809.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q630383",
+      "wikidata_pop_cross_check": 2047
+    },
+    {
+      "place_id": "hohenleuben",
+      "name": "Hohenleuben",
+      "core_name_1870": "Hohenleuben",
+      "modern_municipality_name": "Hohenleuben",
+      "modern_status": "Stadt",
+      "ags": "16076029",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.71128,
+      "lon": 12.05427,
+      "pop_1867": 2536,
+      "pop_1867_matched_sum": 2536,
+      "pop_1867_core": 2536,
+      "pop_modern": 1372,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 9.53,
+      "change_pct": -45.9,
+      "change_core_pct": -45.9,
+      "incorporated_1870_count": 2,
+      "incorporated_1870_places": [
+        "hohenleuben",
+        "schloss-reichenfels"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "hohenleuben",
+          "name": "Hohenleuben",
+          "pop_1867": 2536
+        },
+        {
+          "place_id": "schloss-reichenfels",
+          "name": "Schloss Reichenfels",
+          "pop_1867": null
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Stadt Hohenleuben (1.372 Ew.. 9.53 km²) vereint 2 historische Reuß-j.-L.-Orte (u. a. Schloss Reichenfels) mit zusammen 2.536 Ew. (1867; Kernort Hohenleuben 1867: 2.536). Veränderung vs. Reuß-Bestand: -45.9 %.",
+      "note_en": "Municipal amalgamations: modern Hohenleuben (1,372 inh., 9.53 km²) incorporates 2 historic 1870 Reuß j. L. places (incl. Schloss Reichenfels) totalling 2,536 in 1867 (core Hohenleuben: 2,536). Change vs. combined 1867 Reuß territory: -45.9%.",
+      "source_hist_page": "633",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/633.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q526430",
+      "wikidata_pop_cross_check": 1372
+    },
+    {
+      "place_id": "culm",
+      "name": "Brahmenau (Culm)",
+      "core_name_1870": "Culm",
+      "modern_municipality_name": "Brahmenau",
+      "modern_status": "Gemeinde",
+      "ags": "16076008",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.92162,
+      "lon": 12.15606,
+      "pop_1867": 505,
+      "pop_1867_matched_sum": 505,
+      "pop_1867_core": 194,
+      "pop_modern": 894,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 6.89,
+      "change_pct": 77.0,
+      "change_core_pct": 360.8,
+      "incorporated_1870_count": 4,
+      "incorporated_1870_places": [
+        "culm",
+        "zschippach",
+        "groitschen",
+        "waaswitz"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "culm",
+          "name": "Culm",
+          "pop_1867": 194
+        },
+        {
+          "place_id": "zschippach",
+          "name": "Zschippach",
+          "pop_1867": 170
+        },
+        {
+          "place_id": "groitschen",
+          "name": "Groitschen",
+          "pop_1867": 94
+        },
+        {
+          "place_id": "waaswitz",
+          "name": "Waaswitz",
+          "pop_1867": 47
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Brahmenau (894 Ew.. 6.89 km²) vereint 4 historische Reuß-j.-L.-Orte (u. a. Zschippach. Groitschen. Waaswitz) mit zusammen 505 Ew. (1867; Kernort Culm 1867: 194). Veränderung vs. Reuß-Bestand: +77.0 %. Vereinzelt auch kleinere ehemals nicht-reußische Nachbarorte einbezogen.",
+      "note_en": "Municipal amalgamations: modern Brahmenau (894 inh., 6.89 km²) incorporates 4 historic 1870 Reuß j. L. places (incl. Zschippach, Groitschen, Waaswitz) totalling 505 in 1867 (core Culm: 194). Change vs. combined 1867 Reuß territory: +77.0%. Also includes a small number of adjoining formerly non-Reuß villages.",
+      "source_hist_page": "546",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/546.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q539003",
+      "wikidata_pop_cross_check": 894
+    },
+    {
+      "place_id": "oettersdorf",
+      "name": "Oettersdorf",
+      "core_name_1870": "Oettersdorf",
+      "modern_municipality_name": "Oettersdorf",
+      "modern_status": "Gemeinde",
+      "ags": "16075076",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.59956,
+      "lon": 11.82035,
+      "pop_1867": 776,
+      "pop_1867_matched_sum": 776,
+      "pop_1867_core": 776,
+      "pop_modern": 801,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 10.34,
+      "change_pct": 3.2,
+      "change_core_pct": 3.2,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "oettersdorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "oettersdorf",
+          "name": "Oettersdorf",
+          "pop_1867": 776
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Oettersdorf entspricht im Wesentlichen der historischen 1870er Flur Oettersdorf (1867: 776 → 2025: 801. +3.2 %).",
+      "note_en": "Close boundary continuity: modern Oettersdorf corresponds closely to the 1870 historic Flur Oettersdorf (1867: 776 → 2025: 801, +3.2%).",
+      "source_hist_page": "602",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/602.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q631532",
+      "wikidata_pop_cross_check": 801
+    },
+    {
+      "place_id": "langenwolschendorf",
+      "name": "Langenwolschendorf",
+      "core_name_1870": "Langenwolschendorf",
+      "modern_municipality_name": "Langenwolschendorf",
+      "modern_status": "Gemeinde",
+      "ags": "16076041",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.63546,
+      "lon": 11.95416,
+      "pop_1867": 698,
+      "pop_1867_matched_sum": 698,
+      "pop_1867_core": 698,
+      "pop_modern": 730,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 6.82,
+      "change_pct": 4.6,
+      "change_core_pct": 4.6,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "langenwolschendorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "langenwolschendorf",
+          "name": "Langenwolschendorf",
+          "pop_1867": 698
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Langenwolschendorf entspricht im Wesentlichen der historischen 1870er Flur Langenwolschendorf (1867: 698 → 2025: 730. +4.6 %).",
+      "note_en": "Close boundary continuity: modern Langenwolschendorf corresponds closely to the 1870 historic Flur Langenwolschendorf (1867: 698 → 2025: 730, +4.6%).",
+      "source_hist_page": "655",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/655.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q539169",
+      "wikidata_pop_cross_check": 730
+    },
+    {
+      "place_id": "caaschwitz",
+      "name": "Caaschwitz",
+      "core_name_1870": "Caaschwitz",
+      "modern_municipality_name": "Caaschwitz",
+      "modern_status": "Gemeinde",
+      "ags": "16076012",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.94862,
+      "lon": 11.99484,
+      "pop_1867": 422,
+      "pop_1867_matched_sum": 422,
+      "pop_1867_core": 422,
+      "pop_modern": 598,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 4.19,
+      "change_pct": 41.7,
+      "change_core_pct": 41.7,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "caaschwitz"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "caaschwitz",
+          "name": "Caaschwitz",
+          "pop_1867": 422
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Caaschwitz entspricht im Wesentlichen der historischen 1870er Flur Caaschwitz (1867: 422 → 2025: 598. +41.7 %).",
+      "note_en": "Close boundary continuity: modern Caaschwitz corresponds closely to the 1870 historic Flur Caaschwitz (1867: 422 → 2025: 598, +41.7%).",
+      "source_hist_page": "503",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/503.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q83365",
+      "wikidata_pop_cross_check": 598
+    },
+    {
+      "place_id": "grosssaara",
+      "name": "Saara",
+      "core_name_1870": "Großsaara",
+      "modern_municipality_name": "Saara",
+      "modern_status": "Gemeinde",
+      "ags": "16076064",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.85724,
+      "lon": 11.97677,
+      "pop_1867": 555,
+      "pop_1867_matched_sum": 555,
+      "pop_1867_core": 296,
+      "pop_modern": 592,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 8.55,
+      "change_pct": 6.7,
+      "change_core_pct": 100.0,
+      "incorporated_1870_count": 3,
+      "incorporated_1870_places": [
+        "grosssaara",
+        "kleinsaara",
+        "geissen"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "grosssaara",
+          "name": "Großsaara",
+          "pop_1867": 296
+        },
+        {
+          "place_id": "kleinsaara",
+          "name": "Kleinsaara",
+          "pop_1867": 143
+        },
+        {
+          "place_id": "geissen",
+          "name": "Geißen",
+          "pop_1867": 116
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Saara (592 Ew.. 8.55 km²) vereint 3 historische Reuß-j.-L.-Orte (u. a. Kleinsaara. Geißen) mit zusammen 555 Ew. (1867; Kernort Großsaara 1867: 296). Veränderung vs. Reuß-Bestand: +6.7 %.",
+      "note_en": "Municipal amalgamations: modern Saara (592 inh., 8.55 km²) incorporates 3 historic 1870 Reuß j. L. places (incl. Kleinsaara, Geißen) totalling 555 in 1867 (core Großsaara: 296). Change vs. combined 1867 Reuß territory: +6.7%.",
+      "source_hist_page": "467",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/467.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q573531",
+      "wikidata_pop_cross_check": 592
+    },
+    {
+      "place_id": "dittersdorf",
+      "name": "Dittersdorf",
+      "core_name_1870": "Dittersdorf",
+      "modern_municipality_name": "Dittersdorf",
+      "modern_status": "Gemeinde",
+      "ags": "16075014",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.64333,
+      "lon": 11.81715,
+      "pop_1867": 469,
+      "pop_1867_matched_sum": 469,
+      "pop_1867_core": 363,
+      "pop_modern": 445,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 15.67,
+      "change_pct": -5.1,
+      "change_core_pct": 22.6,
+      "incorporated_1870_count": 2,
+      "incorporated_1870_places": [
+        "dittersdorf",
+        "dragensdorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "dittersdorf",
+          "name": "Dittersdorf",
+          "pop_1867": 363
+        },
+        {
+          "place_id": "dragensdorf",
+          "name": "Dragensdorf",
+          "pop_1867": 106
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Dittersdorf (445 Ew.. 15.67 km²) vereint 2 historische Reuß-j.-L.-Orte (u. a. Dragensdorf) mit zusammen 469 Ew. (1867; Kernort Dittersdorf 1867: 363). Veränderung vs. Reuß-Bestand: -5.1 %.",
+      "note_en": "Municipal amalgamations: modern Dittersdorf (445 inh., 15.67 km²) incorporates 2 historic 1870 Reuß j. L. places (incl. Dragensdorf) totalling 469 in 1867 (core Dittersdorf: 363). Change vs. combined 1867 Reuß territory: -5.1%.",
+      "source_hist_page": "614",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/614.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q554713",
+      "wikidata_pop_cross_check": 445
+    },
+    {
+      "place_id": "tegau",
+      "name": "Tegau",
+      "core_name_1870": "Tegau",
+      "modern_municipality_name": "Tegau",
+      "modern_status": "Gemeinde",
+      "ags": "16075109",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.64872,
+      "lon": 11.86235,
+      "pop_1867": 504,
+      "pop_1867_matched_sum": 504,
+      "pop_1867_core": 350,
+      "pop_modern": 383,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 7.16,
+      "change_pct": -24.0,
+      "change_core_pct": 9.4,
+      "incorporated_1870_count": 2,
+      "incorporated_1870_places": [
+        "tegau",
+        "burkersdorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "tegau",
+          "name": "Tegau",
+          "pop_1867": 350
+        },
+        {
+          "place_id": "burkersdorf",
+          "name": "Burkersdorf",
+          "pop_1867": 154
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Tegau (383 Ew.. 7.16 km²) vereint 2 historische Reuß-j.-L.-Orte (u. a. Burkersdorf) mit zusammen 504 Ew. (1867; Kernort Tegau 1867: 350). Veränderung vs. Reuß-Bestand: -24.0 %.",
+      "note_en": "Municipal amalgamations: modern Tegau (383 inh., 7.16 km²) incorporates 2 historic 1870 Reuß j. L. places (incl. Burkersdorf) totalling 504 in 1867 (core Tegau: 350). Change vs. combined 1867 Reuß territory: -24.0%.",
+      "source_hist_page": "617",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/617.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q660166",
+      "wikidata_pop_cross_check": 383
+    },
+    {
+      "place_id": "hundhaupten",
+      "name": "Hundhaupten",
+      "core_name_1870": "Hundhaupten",
+      "modern_municipality_name": "Hundhaupten",
+      "modern_status": "Gemeinde",
+      "ags": "16076033",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.83095,
+      "lon": 11.98889,
+      "pop_1867": 165,
+      "pop_1867_matched_sum": 165,
+      "pop_1867_core": 165,
+      "pop_modern": 331,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 7.89,
+      "change_pct": 100.6,
+      "change_core_pct": 100.6,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "hundhaupten"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "hundhaupten",
+          "name": "Hundhaupten",
+          "pop_1867": 165
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Hundhaupten entspricht im Wesentlichen der historischen 1870er Flur Hundhaupten (1867: 165 → 2025: 331. +100.6 %).",
+      "note_en": "Close boundary continuity: modern Hundhaupten corresponds closely to the 1870 historic Flur Hundhaupten (1867: 165 → 2025: 331, +100.6%).",
+      "source_hist_page": "461",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/461.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q539147",
+      "wikidata_pop_cross_check": 331
+    },
+    {
+      "place_id": "weissendorf",
+      "name": "Weißendorf",
+      "core_name_1870": "Weißendorf",
+      "modern_municipality_name": "Weißendorf",
+      "modern_status": "Gemeinde",
+      "ags": "16076081",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.67556,
+      "lon": 12.00029,
+      "pop_1867": 442,
+      "pop_1867_matched_sum": 442,
+      "pop_1867_core": 442,
+      "pop_modern": 312,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 3.63,
+      "change_pct": -29.4,
+      "change_core_pct": -29.4,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "weissendorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "weissendorf",
+          "name": "Weißendorf",
+          "pop_1867": 442
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Weißendorf entspricht im Wesentlichen der historischen 1870er Flur Weißendorf (1867: 442 → 2025: 312. -29.4 %).",
+      "note_en": "Close boundary continuity: modern Weißendorf corresponds closely to the 1870 historic Flur Weißendorf (1867: 442 → 2025: 312, -29.4%).",
+      "source_hist_page": "654",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/654.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q538951",
+      "wikidata_pop_cross_check": 312
+    },
+    {
+      "place_id": "goerkwitz",
+      "name": "Görkwitz",
+      "core_name_1870": "Görkwitz",
+      "modern_municipality_name": "Görkwitz",
+      "modern_status": "Gemeinde",
+      "ags": "16075033",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.58864,
+      "lon": 11.78738,
+      "pop_1867": 304,
+      "pop_1867_matched_sum": 304,
+      "pop_1867_core": 304,
+      "pop_modern": 305,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 5.85,
+      "change_pct": 0.3,
+      "change_core_pct": 0.3,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "goerkwitz"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "goerkwitz",
+          "name": "Görkwitz",
+          "pop_1867": 304
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Görkwitz entspricht im Wesentlichen der historischen 1870er Flur Görkwitz (1867: 304 → 2025: 305. +0.3 %).",
+      "note_en": "Close boundary continuity: modern Görkwitz corresponds closely to the 1870 historic Flur Görkwitz (1867: 304 → 2025: 305, +0.3%).",
+      "source_hist_page": "600",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/600.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q627696",
+      "wikidata_pop_cross_check": 305
+    },
+    {
+      "place_id": "loehma",
+      "name": "Löhma",
+      "core_name_1870": "Löhma",
+      "modern_municipality_name": "Löhma",
+      "modern_status": "Gemeinde",
+      "ags": "16075063",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.61167,
+      "lon": 11.85202,
+      "pop_1867": 459,
+      "pop_1867_matched_sum": 459,
+      "pop_1867_core": 459,
+      "pop_modern": 266,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 10.46,
+      "change_pct": -42.0,
+      "change_core_pct": -42.0,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "loehma"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "loehma",
+          "name": "Löhma",
+          "pop_1867": 459
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Löhma entspricht im Wesentlichen der historischen 1870er Flur Löhma (1867: 459 → 2025: 266. -42.0 %).",
+      "note_en": "Close boundary continuity: modern Löhma corresponds closely to the 1870 historic Flur Löhma (1867: 459 → 2025: 266, -42.0%).",
+      "source_hist_page": "606",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/606.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q659352",
+      "wikidata_pop_cross_check": 266
+    },
+    {
+      "place_id": "bethenhausen",
+      "name": "Bethenhausen",
+      "core_name_1870": "Bethenhausen",
+      "modern_municipality_name": "Bethenhausen",
+      "modern_status": "Gemeinde",
+      "ags": "16076006",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.92922,
+      "lon": 12.19957,
+      "pop_1867": 219,
+      "pop_1867_matched_sum": 219,
+      "pop_1867_core": 111,
+      "pop_modern": 211,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 3.08,
+      "change_pct": -3.7,
+      "change_core_pct": 90.1,
+      "incorporated_1870_count": 2,
+      "incorporated_1870_places": [
+        "bethenhausen",
+        "caasen"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "bethenhausen",
+          "name": "Bethenhausen",
+          "pop_1867": 111
+        },
+        {
+          "place_id": "caasen",
+          "name": "Caasen",
+          "pop_1867": 108
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Bethenhausen (211 Ew.. 3.08 km²) vereint 2 historische Reuß-j.-L.-Orte (u. a. Caasen) mit zusammen 219 Ew. (1867; Kernort Bethenhausen 1867: 111). Veränderung vs. Reuß-Bestand: -3.7 %.",
+      "note_en": "Municipal amalgamations: modern Bethenhausen (211 inh., 3.08 km²) incorporates 2 historic 1870 Reuß j. L. places (incl. Caasen) totalling 219 in 1867 (core Bethenhausen: 111). Change vs. combined 1867 Reuß territory: -3.7%.",
+      "source_hist_page": "539",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/539.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q538963",
+      "wikidata_pop_cross_check": 211
+    },
+    {
+      "place_id": "goeschitz",
+      "name": "Göschitz",
+      "core_name_1870": "Göschitz",
+      "modern_municipality_name": "Göschitz",
+      "modern_status": "Gemeinde",
+      "ags": "16075034",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.6262,
+      "lon": 11.86949,
+      "pop_1867": 387,
+      "pop_1867_matched_sum": 387,
+      "pop_1867_core": 278,
+      "pop_modern": 209,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 7.83,
+      "change_pct": -46.0,
+      "change_core_pct": -24.8,
+      "incorporated_1870_count": 2,
+      "incorporated_1870_places": [
+        "goeschitz",
+        "roedersdorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "goeschitz",
+          "name": "Göschitz",
+          "pop_1867": 278
+        },
+        {
+          "place_id": "roedersdorf",
+          "name": "Rödersdorf",
+          "pop_1867": 109
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Gebietsreform / Eingemeindungen: Die heutige Gemeinde Göschitz (209 Ew.. 7.83 km²) vereint 2 historische Reuß-j.-L.-Orte (u. a. Rödersdorf) mit zusammen 387 Ew. (1867; Kernort Göschitz 1867: 278). Veränderung vs. Reuß-Bestand: -46.0 %.",
+      "note_en": "Municipal amalgamations: modern Göschitz (209 inh., 7.83 km²) incorporates 2 historic 1870 Reuß j. L. places (incl. Rödersdorf) totalling 387 in 1867 (core Göschitz: 278). Change vs. combined 1867 Reuß territory: -46.0%.",
+      "source_hist_page": "609",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/609.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q628850",
+      "wikidata_pop_cross_check": 209
+    },
+    {
+      "place_id": "kirschkau",
+      "name": "Kirschkau",
+      "core_name_1870": "Kirschkau",
+      "modern_municipality_name": "Kirschkau",
+      "modern_status": "Gemeinde",
+      "ags": "16075048",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.60487,
+      "lon": 11.88708,
+      "pop_1867": 294,
+      "pop_1867_matched_sum": 294,
+      "pop_1867_core": 294,
+      "pop_modern": 185,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 6.0,
+      "change_pct": -37.1,
+      "change_core_pct": -37.1,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "kirschkau"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "kirschkau",
+          "name": "Kirschkau",
+          "pop_1867": 294
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Kirschkau entspricht im Wesentlichen der historischen 1870er Flur Kirschkau (1867: 294 → 2025: 185. -37.1 %).",
+      "note_en": "Close boundary continuity: modern Kirschkau corresponds closely to the 1870 historic Flur Kirschkau (1867: 294 → 2025: 185, -37.1%).",
+      "source_hist_page": "622",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/622.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q545059",
+      "wikidata_pop_cross_check": 185
+    },
+    {
+      "place_id": "poermitz",
+      "name": "Pörmitz",
+      "core_name_1870": "Pörmitz",
+      "modern_municipality_name": "Pörmitz",
+      "modern_status": "Gemeinde",
+      "ags": "16075084",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.61362,
+      "lon": 11.80715,
+      "pop_1867": 252,
+      "pop_1867_matched_sum": 252,
+      "pop_1867_core": 252,
+      "pop_modern": 143,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 6.36,
+      "change_pct": -43.3,
+      "change_core_pct": -43.3,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "poermitz"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "poermitz",
+          "name": "Pörmitz",
+          "pop_1867": 252
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Pörmitz entspricht im Wesentlichen der historischen 1870er Flur Pörmitz (1867: 252 → 2025: 143. -43.3 %).",
+      "note_en": "Close boundary continuity: modern Pörmitz corresponds closely to the 1870 historic Flur Pörmitz (1867: 252 → 2025: 143, -43.3%).",
+      "source_hist_page": "604",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/604.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q659337",
+      "wikidata_pop_cross_check": 143
+    },
+    {
+      "place_id": "schwaara",
+      "name": "Schwaara",
+      "core_name_1870": "Schwaara",
+      "modern_municipality_name": "Schwaara",
+      "modern_status": "Gemeinde",
+      "ags": "16076067",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.90347,
+      "lon": 12.14307,
+      "pop_1867": 185,
+      "pop_1867_matched_sum": 185,
+      "pop_1867_core": 185,
+      "pop_modern": 131,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 3.55,
+      "change_pct": -29.2,
+      "change_core_pct": -29.2,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "schwaara"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "schwaara",
+          "name": "Schwaara",
+          "pop_1867": 185
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Schwaara entspricht im Wesentlichen der historischen 1870er Flur Schwaara (1867: 185 → 2025: 131. -29.2 %).",
+      "note_en": "Close boundary continuity: modern Schwaara corresponds closely to the 1870 historic Flur Schwaara (1867: 185 → 2025: 131, -29.2%).",
+      "source_hist_page": "553",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/553.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q534815",
+      "wikidata_pop_cross_check": 131
+    },
+    {
+      "place_id": "hirschfeld",
+      "name": "Hirschfeld",
+      "core_name_1870": "Hirschfeld",
+      "modern_municipality_name": "Hirschfeld",
+      "modern_status": "Gemeinde",
+      "ags": "16076028",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.94162,
+      "lon": 12.18791,
+      "pop_1867": 228,
+      "pop_1867_matched_sum": 228,
+      "pop_1867_core": 228,
+      "pop_modern": 94,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 3.74,
+      "change_pct": -58.8,
+      "change_core_pct": -58.8,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "hirschfeld"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "hirschfeld",
+          "name": "Hirschfeld",
+          "pop_1867": 228
+        }
+      ],
+      "has_non_reuss_incorporated": false,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Weitgehende Gebietskontinuität: Die heutige Gemeinde Hirschfeld entspricht im Wesentlichen der historischen 1870er Flur Hirschfeld (1867: 228 → 2025: 94. -58.8 %).",
+      "note_en": "Close boundary continuity: modern Hirschfeld corresponds closely to the 1870 historic Flur Hirschfeld (1867: 228 → 2025: 94, -58.8%).",
+      "source_hist_page": "536",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/536.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q554737",
+      "wikidata_pop_cross_check": 94
+    }
+  ],
+  "external_seat_mergers": [
+    {
+      "place_id": "triebes",
+      "name": "Zeulenroda-Triebes (Triebes)",
+      "core_name_1870": "Triebes",
+      "modern_municipality_name": "Zeulenroda-Triebes",
+      "modern_status": "Stadt",
+      "ags": "16076087",
+      "state_code": "TH",
+      "landestheil": "Schleiz",
+      "lat": 50.68489,
+      "lon": 12.02042,
+      "pop_1867": 3422,
+      "pop_1867_matched_sum": 3422,
+      "pop_1867_core": 1760,
+      "pop_modern": 15624,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 135.14,
+      "change_pct": 356.6,
+      "change_core_pct": 787.7,
+      "incorporated_1870_count": 7,
+      "incorporated_1870_places": [
+        "triebes",
+        "niederboehmsdorf",
+        "pahren",
+        "weckersdorf",
+        "leitlitz",
+        "kleinwolschendorf",
+        "poellwitz"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "triebes",
+          "name": "Triebes",
+          "pop_1867": 1760
+        },
+        {
+          "place_id": "niederboehmsdorf",
+          "name": "Niederböhmsdorf",
+          "pop_1867": 430
+        },
+        {
+          "place_id": "pahren",
+          "name": "Pahren",
+          "pop_1867": 354
+        },
+        {
+          "place_id": "weckersdorf",
+          "name": "Weckersdorf",
+          "pop_1867": 306
+        },
+        {
+          "place_id": "leitlitz",
+          "name": "Leitlitz",
+          "pop_1867": 229
+        },
+        {
+          "place_id": "kleinwolschendorf",
+          "name": "Kleinwolschendorf",
+          "pop_1867": 206
+        },
+        {
+          "place_id": "poellwitz",
+          "name": "Pöllwitz",
+          "pop_1867": 137
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Stadt Zeulenroda-Triebes (15.624 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 7 ehemalige Reuß-Orte (Triebes. Niederböhmsdorf. Pahren. Weckersdorf. Leitlitz; zusammen 3.422 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Zeulenroda-Triebes (15,624 inh.) had its historic seat outside Reuß j. L. and incorporates 7 former Reuß villages (Triebes, Niederböhmsdorf, Pahren, Weckersdorf, Leitlitz; combined 1867 pop. 3,422). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "650",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/650.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q62268",
+      "wikidata_pop_cross_check": 15624
+    },
+    {
+      "place_id": "ruppersdorf",
+      "name": "Remptendorf (Ruppersdorf)",
+      "core_name_1870": "Ruppersdorf",
+      "modern_municipality_name": "Remptendorf",
+      "modern_status": "Gemeinde",
+      "ags": "16075134",
+      "state_code": "TH",
+      "landestheil": "Lobenstein-Ebersdorf",
+      "lat": 50.5107,
+      "lon": 11.57618,
+      "pop_1867": 1957,
+      "pop_1867_matched_sum": 1957,
+      "pop_1867_core": 426,
+      "pop_modern": 3052,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 97.81,
+      "change_pct": 56.0,
+      "change_core_pct": 616.4,
+      "incorporated_1870_count": 8,
+      "incorporated_1870_places": [
+        "ruppersdorf",
+        "thimmendorf",
+        "gahma",
+        "eliasbrunn",
+        "altengesees",
+        "thierbach",
+        "lueckenmuehle",
+        "karolinenfield"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "ruppersdorf",
+          "name": "Ruppersdorf",
+          "pop_1867": 426
+        },
+        {
+          "place_id": "thimmendorf",
+          "name": "Thimmendorf",
+          "pop_1867": 358
+        },
+        {
+          "place_id": "gahma",
+          "name": "Gahma",
+          "pop_1867": 294
+        },
+        {
+          "place_id": "eliasbrunn",
+          "name": "Eliasbrunn",
+          "pop_1867": 267
+        },
+        {
+          "place_id": "altengesees",
+          "name": "Altengesees",
+          "pop_1867": 245
+        },
+        {
+          "place_id": "thierbach",
+          "name": "Thierbach",
+          "pop_1867": 179
+        },
+        {
+          "place_id": "lueckenmuehle",
+          "name": "Lückenmühle",
+          "pop_1867": 124
+        },
+        {
+          "place_id": "karolinenfield",
+          "name": "Karolinenfield",
+          "pop_1867": 64
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Gemeinde Remptendorf (3.052 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 8 ehemalige Reuß-Orte (Ruppersdorf. Thimmendorf. Gahma. Eliasbrunn. Altengesees; zusammen 1.957 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Remptendorf (3,052 inh.) had its historic seat outside Reuß j. L. and incorporates 8 former Reuß villages (Ruppersdorf, Thimmendorf, Gahma, Eliasbrunn, Altengesees; combined 1867 pop. 1,957). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "750",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/750.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q529774",
+      "wikidata_pop_cross_check": 3052
+    },
+    {
+      "place_id": "schoena",
+      "name": "Münchenbernsdorf (Schöna)",
+      "core_name_1870": "Schöna",
+      "modern_municipality_name": "Münchenbernsdorf",
+      "modern_status": "Stadt",
+      "ags": "16076049",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.84111,
+      "lon": 11.96536,
+      "pop_1867": 163,
+      "pop_1867_matched_sum": 163,
+      "pop_1867_core": 163,
+      "pop_modern": 2796,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 15.45,
+      "change_pct": 1615.3,
+      "change_core_pct": 1615.3,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "schoena"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "schoena",
+          "name": "Schöna",
+          "pop_1867": 163
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Stadt Münchenbernsdorf (2.796 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 1 ehemalige Reuß-Orte (Schöna; zusammen 163 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Münchenbernsdorf (2,796 inh.) had its historic seat outside Reuß j. L. and incorporates 1 former Reuß villages (Schöna; combined 1867 pop. 163). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "462",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/462.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q526374",
+      "wikidata_pop_cross_check": 2796
+    },
+    {
+      "place_id": "gebersreuth",
+      "name": "Gefell (Gebersreuth)",
+      "core_name_1870": "Gebersreuth",
+      "modern_municipality_name": "Gefell",
+      "modern_status": "Stadt",
+      "ags": "16075131",
+      "state_code": "TH",
+      "landestheil": "Lobenstein-Ebersdorf",
+      "lat": 50.42897,
+      "lon": 11.89368,
+      "pop_1867": 2168,
+      "pop_1867_matched_sum": 2168,
+      "pop_1867_core": 444,
+      "pop_modern": 2278,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 45.22,
+      "change_pct": 5.1,
+      "change_core_pct": 413.1,
+      "incorporated_1870_count": 7,
+      "incorporated_1870_places": [
+        "gebersreuth",
+        "froessen",
+        "langgruen",
+        "dobareuth",
+        "blintendorf",
+        "goettengruen",
+        "moedlareuth"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "gebersreuth",
+          "name": "Gebersreuth",
+          "pop_1867": 444
+        },
+        {
+          "place_id": "froessen",
+          "name": "Frössen",
+          "pop_1867": 422
+        },
+        {
+          "place_id": "langgruen",
+          "name": "Langgrün",
+          "pop_1867": 396
+        },
+        {
+          "place_id": "dobareuth",
+          "name": "Dobareuth",
+          "pop_1867": 387
+        },
+        {
+          "place_id": "blintendorf",
+          "name": "Blintendorf",
+          "pop_1867": 299
+        },
+        {
+          "place_id": "goettengruen",
+          "name": "Göttengrün",
+          "pop_1867": 126
+        },
+        {
+          "place_id": "moedlareuth",
+          "name": "Mödlareuth",
+          "pop_1867": 94
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Stadt Gefell (2.278 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 7 ehemalige Reuß-Orte (Gebersreuth. Frössen. Langgrün. Dobareuth. Blintendorf; zusammen 2.168 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Gefell (2,278 inh.) had its historic seat outside Reuß j. L. and incorporates 7 former Reuß villages (Gebersreuth, Frössen, Langgrün, Dobareuth, Blintendorf; combined 1867 pop. 2,168). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "820",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/820.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q529761",
+      "wikidata_pop_cross_check": 2278
+    },
+    {
+      "place_id": "roettersdorf",
+      "name": "Lehesten (Röttersdorf)",
+      "core_name_1870": "Röttersdorf",
+      "modern_municipality_name": "Lehesten",
+      "modern_status": "Stadt",
+      "ags": "16073046",
+      "state_code": "TH",
+      "landestheil": "Lobenstein-Ebersdorf",
+      "lat": 50.46702,
+      "lon": 11.47843,
+      "pop_1867": 276,
+      "pop_1867_matched_sum": 276,
+      "pop_1867_core": 276,
+      "pop_modern": 1467,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 35.94,
+      "change_pct": 431.5,
+      "change_core_pct": 431.5,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "roettersdorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "roettersdorf",
+          "name": "Röttersdorf",
+          "pop_1867": 276
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [
+        "Wetzstein"
+      ],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Stadt Lehesten (1.467 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 1 ehemalige Reuß-Orte (Röttersdorf; zusammen 276 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Lehesten (1,467 inh.) had its historic seat outside Reuß j. L. and incorporates 1 former Reuß villages (Röttersdorf; combined 1867 pop. 276). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "772",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/772.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q559802",
+      "wikidata_pop_cross_check": 1467
+    },
+    {
+      "place_id": "naundorf",
+      "name": "Großenstein (Naundorf)",
+      "core_name_1870": "Naundorf",
+      "modern_municipality_name": "Großenstein",
+      "modern_status": "Gemeinde",
+      "ags": "16076023",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.91394,
+      "lon": 12.1912,
+      "pop_1867": 366,
+      "pop_1867_matched_sum": 366,
+      "pop_1867_core": 366,
+      "pop_modern": 1170,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 14.51,
+      "change_pct": 219.7,
+      "change_core_pct": 219.7,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "naundorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "naundorf",
+          "name": "Naundorf",
+          "pop_1867": 366
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Gemeinde Großenstein (1.170 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 1 ehemalige Reuß-Orte (Naundorf; zusammen 366 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Großenstein (1,170 inh.) had its historic seat outside Reuß j. L. and incorporates 1 former Reuß villages (Naundorf; combined 1867 pop. 366). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "540",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/540.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q554764",
+      "wikidata_pop_cross_check": 1170
+    },
+    {
+      "place_id": "seifartsdorf",
+      "name": "Silbitz (Seifartsdorf)",
+      "core_name_1870": "Seifartsdorf",
+      "modern_municipality_name": "Silbitz",
+      "modern_status": "Gemeinde",
+      "ags": "16074092",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.94451,
+      "lon": 11.95437,
+      "pop_1867": 148,
+      "pop_1867_matched_sum": 148,
+      "pop_1867_core": 148,
+      "pop_modern": 597,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 11.2,
+      "change_pct": 303.4,
+      "change_core_pct": 303.4,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "seifartsdorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "seifartsdorf",
+          "name": "Seifartsdorf",
+          "pop_1867": 148
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Gemeinde Silbitz (597 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 1 ehemalige Reuß-Orte (Seifartsdorf; zusammen 148 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Silbitz (597 inh.) had its historic seat outside Reuß j. L. and incorporates 1 former Reuß villages (Seifartsdorf; combined 1867 pop. 148). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "501",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/501.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q567896",
+      "wikidata_pop_cross_check": 597
+    },
+    {
+      "place_id": "lothra",
+      "name": "Drognitz (Lothra)",
+      "core_name_1870": "Lothra",
+      "modern_municipality_name": "Drognitz",
+      "modern_status": "Gemeinde",
+      "ags": "16073107",
+      "state_code": "TH",
+      "landestheil": "Lobenstein-Ebersdorf",
+      "lat": 50.56832,
+      "lon": 11.55844,
+      "pop_1867": 273,
+      "pop_1867_matched_sum": 273,
+      "pop_1867_core": 273,
+      "pop_modern": 578,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 24.02,
+      "change_pct": 111.7,
+      "change_core_pct": 111.7,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "lothra"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "lothra",
+          "name": "Lothra",
+          "pop_1867": 273
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Gemeinde Drognitz (578 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 1 ehemalige Reuß-Orte (Lothra; zusammen 273 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Drognitz (578 inh.) had its historic seat outside Reuß j. L. and incorporates 1 former Reuß villages (Lothra; combined 1867 pop. 273). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "758",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/758.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q559748",
+      "wikidata_pop_cross_check": 578
+    },
+    {
+      "place_id": "lichtenberg",
+      "name": "Kauern (Lichtenberg)",
+      "core_name_1870": "Lichtenberg",
+      "modern_municipality_name": "Kauern",
+      "modern_status": "Gemeinde",
+      "ags": "16076034",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.83018,
+      "lon": 12.14205,
+      "pop_1867": 125,
+      "pop_1867_matched_sum": 125,
+      "pop_1867_core": 125,
+      "pop_modern": 436,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 8.31,
+      "change_pct": 248.8,
+      "change_core_pct": 248.8,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "lichtenberg"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "lichtenberg",
+          "name": "Lichtenberg",
+          "pop_1867": 125
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Gemeinde Kauern (436 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 1 ehemalige Reuß-Orte (Lichtenberg; zusammen 125 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Kauern (436 inh.) had its historic seat outside Reuß j. L. and incorporates 1 former Reuß villages (Lichtenberg; combined 1867 pop. 125). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "563",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/563.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q554668",
+      "wikidata_pop_cross_check": 436
+    },
+    {
+      "place_id": "waltersdorf",
+      "name": "Lindenkreuz (Waltersdorf)",
+      "core_name_1870": "Waltersdorf",
+      "modern_municipality_name": "Lindenkreuz",
+      "modern_status": "Gemeinde",
+      "ags": "16076044",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.84965,
+      "lon": 11.93342,
+      "pop_1867": 345,
+      "pop_1867_matched_sum": 345,
+      "pop_1867_core": 345,
+      "pop_modern": 419,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 8.99,
+      "change_pct": 21.4,
+      "change_core_pct": 21.4,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "waltersdorf"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "waltersdorf",
+          "name": "Waltersdorf",
+          "pop_1867": 345
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Gemeinde Lindenkreuz (419 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 1 ehemalige Reuß-Orte (Waltersdorf; zusammen 345 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Lindenkreuz (419 inh.) had its historic seat outside Reuß j. L. and incorporates 1 former Reuß villages (Waltersdorf; combined 1867 pop. 345). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "463",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/463.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q539097",
+      "wikidata_pop_cross_check": 419
+    },
+    {
+      "place_id": "pohlen",
+      "name": "Linda b.Weida (Pohlen)",
+      "core_name_1870": "Pohlen",
+      "modern_municipality_name": "Linda b.Weida",
+      "modern_status": "Gemeinde",
+      "ags": "16076043",
+      "state_code": "TH",
+      "landestheil": "Gera",
+      "lat": 50.80725,
+      "lon": 12.16456,
+      "pop_1867": 126,
+      "pop_1867_matched_sum": 126,
+      "pop_1867_core": 126,
+      "pop_modern": 412,
+      "modern_year": 2025,
+      "modern_date": "2025-12-31",
+      "area_km2_modern": 8.84,
+      "change_pct": 227.0,
+      "change_core_pct": 227.0,
+      "incorporated_1870_count": 1,
+      "incorporated_1870_places": [
+        "pohlen"
+      ],
+      "incorporated_1870_details": [
+        {
+          "place_id": "pohlen",
+          "name": "Pohlen",
+          "pop_1867": 126
+        }
+      ],
+      "has_non_reuss_incorporated": true,
+      "non_reuss_incorporated_sample": [],
+      "note_de": "Eingemeindung in 1870 nicht-reußischen Hauptort: Die heutige Gemeinde Linda b.Weida (412 Ew.) hat ihren historischen Kern außerhalb von Reuß j. L. und umfasst 1 ehemalige Reuß-Orte (Pohlen; zusammen 126 Ew. 1867). Direkter Prozentvergleich wegen Gebietsfremdanteil nicht für den Kernvergleich verwendet.",
+      "note_en": "Merged into a non-Reuß 1870 seat: modern Linda b.Weida (412 inh.) had its historic seat outside Reuß j. L. and incorporates 1 former Reuß villages (Pohlen; combined 1867 pop. 126). Excluded from direct percentage-change ranking to avoid boundary distortion.",
+      "source_hist_page": "564",
+      "source_hist_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/564.html",
+      "source_mod": "BKG VG250-EW (Destatis / Statistische Landesämter, Stand 31.12.2025)",
+      "qid": "Q573495",
+      "wikidata_pop_cross_check": 412
+    }
+  ]
+}

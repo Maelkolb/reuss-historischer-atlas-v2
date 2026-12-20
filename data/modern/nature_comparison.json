@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "generated_at": "2026-12-20T00:16:54.751127+00:00",
+    "historical_source": "Georg Brückner (1870), Ch. I.5 Gewässer (pp. 34–45) & Ch. I.9 Thierwelt (pp. 82–90)",
+    "modern_sources": [
+      "BKG DLM250 WFS (dlm250:objart_44006_f — Reservoirs)",
+      "BfN Schutzgebiete WFS (Naturparke, Naturschutzgebiete, FFH / Natura 2000)",
+      "TLUBN Thüringer Landesamt für Umwelt, Bergbau und Naturschutz & BfN Rote Listen"
+    ],
+    "polygon_count": 26,
+    "species_count": 12
+  },
+  "landscape_transformations": [
+    {
+      "id": "saale_cascade",
+      "title_de": "Vom ungestauten Flößerfluss zur Saalekaskade (1932–1942)",
+      "title_en": "From Un-dammed Timber-Floating River to the Saale Cascade (1932–1942)",
+      "summary_de": "1870 floss die Obere Saale frei durch tiefe Schiefergebirgs-Durchbruchstäler, gesäumt von Eisenhämmern, Mühlen und Holzflößerei. Zwischen 1932 (Bleilochtalsperre, 215 Mio. m³) und 1942 (Hohenwartetalsperre, 182 Mio. m³) entstand Deutschlands größte Talsperrenkaskade — das ‚Thüringer Meer‘.",
+      "summary_en": "In 1870 the Upper Saale flowed freely through steep slate gorges lined with iron hammers, mills and timber-floating reaches. Between 1932 (Bleiloch, 215 million m³) and 1942 (Hohenwarte, 182 million m³), Germany's largest reservoir cascade ('Thuringian Sea') reshaped the valley."
+    },
+    {
+      "id": "plothen_continuity",
+      "title_de": "Plothener Teiche: 150 Jahre ökologische Kontinuität",
+      "title_en": "Plothen Ponds: 150 Years of Ecological Continuity",
+      "summary_de": "Die von Brückner beschriebenen über 1.000 mittelalterlichen Karpfenteiche auf der Plothen–Dittersdorfer Hochfläche bilden heute das 10,95 km² große NSG Dreba-Plothener Teichgebiet (seit 1967) — ein herausragendes Beispiel historischer Kulturlandschaftskontinuität.",
+      "summary_en": "The 1,000+ medieval carp ponds described by Brückner on the Plothen–Dittersdorf plateau now form the 10.95 km² Dreba-Plothener Teichgebiet Nature Reserve (est. 1967), preserving a rare continuous cultural-ecological wetland."
+    },
+    {
+      "id": "green_belt",
+      "title_de": "Historische Landesgrenze als ‚Grünes Band‘",
+      "title_en": "Historic Principality Frontier as Germany's 'Green Belt'",
+      "summary_de": "Die 1870er Südgrenze von Reuß j. L. gegen Bayern (Tannbach bei Mödlareuth, Muschwitz bei Grumbach/Blankenstein) wurde 1945–1989 zur innerdeutschen Grenze und bildet heute ein durchgehendes Naturschutzband (NSG Tannbach, NSG Thüringische Muschwitz).",
+      "summary_en": "Reuß j. L.'s 1870 southern border with Bavaria (Tannbach at Mödlareuth, Muschwitz near Grumbach/Blankenstein) became the 1945–1989 Iron Curtain and survives today as a protected biodiversity corridor ('Grünes Band')."
+    }
+  ],
+  "nature_wildlife_compare": [
+    {
+      "species_de": "Wolf",
+      "species_en": "Grey Wolf",
+      "latin": "Canis lupus",
+      "status_1870_de": "Ausgerottet im 18. Jh. (einige Jahrzehnte nach ca. 1730 im Frankenwald/Oberland).",
+      "status_1870_en": "Extirpated in the 18th century (a few decades after c. 1730 in the Franconian Forest / Oberland).",
+      "year_extirpated": 1760,
+      "year_extirpated_label": "ca. 1750–1770",
+      "status_today_de": "Wiederkehrer in Thüringen (streng geschützt nach FFH-Anhang II/IV; Einzelnachweise und Territorien in Thüringen durch Kompetenzzentrum Wolf/Biber/Luchs am TLUBN dokumentiert, u. a. Ohrdruf/Ilm-Kreis und Durchzügler in Ostthüringen).",
+      "status_today_en": "Returning in Thuringia (strictly protected under EU Habitats Directive; resident territories and dispersing individuals documented by TLUBN / DBBW in Thuringia).",
+      "trend": "returning",
+      "place_ids": [
+        "grumbach",
+        "lobenstein"
+      ],
+      "page": "82",
+      "quote": "einige Jahrzehnte darauf das Geschlecht der Wölfe [ausgerottet]",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/82.html",
+      "source_mod": "TLUBN Kompetenzzentrum Wolf/Biber/Luchs & DBBW Bundesmonitoring (2024/2025)"
+    },
+    {
+      "species_de": "Braunbär",
+      "species_en": "Brown Bear",
+      "latin": "Ursus arctos",
+      "status_1870_de": "Ausgerottet — die drei letzten Bären wurden um 1730 in einem Winter in der Hart bei Langenwetzendorf erlegt.",
+      "status_1870_en": "Extirpated — the last three bears were shot in one winter around 1730 in the Hart woodland near Langenwetzendorf.",
+      "year_extirpated": 1730,
+      "year_extirpated_label": "ca. 1730",
+      "status_today_de": "Weiterhin ausgestorben in Thüringen und Mitteldeutschland (kein Vorkommen).",
+      "status_today_en": "Remains regionally extinct across Thuringia and central Germany.",
+      "trend": "still_extinct",
+      "place_ids": [
+        "langenwetzendorf"
+      ],
+      "page": "82",
+      "quote": "Die drei letzten Bären wurden in einem Winter um 1730 in der Hart bei Langenwetzendorf erlegt",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/82.html",
+      "source_mod": "BfN Rote Liste Säugetiere Deutschlands (2020) / TLUBN"
+    },
+    {
+      "species_de": "Eurasischer Luchs",
+      "species_en": "Eurasian Lynx",
+      "latin": "Lynx lynx",
+      "status_1870_de": "Um 1730 im Frankenwald und Oberland ausgerottet.",
+      "status_1870_en": "Extirpated around 1730 in the Franconian Forest and Oberland.",
+      "year_extirpated": 1730,
+      "year_extirpated_label": "ca. 1730",
+      "status_today_de": "Aktive Wiederansiedlung in Thüringen (Projekt „Luchs Thüringen – Europas Luchse vernetzen“ ab 2024 im Thüringer Wald; gelegentliche Einzelnachweise im Schiefergebirge/Frankenwald, TLUBN).",
+      "status_today_en": "Active reintroduction in Thuringia (Thuringian Forest release programme from 2024; sporadic records reaching the Slate Mountains / Franconian Forest, TLUBN).",
+      "trend": "reintroduced",
+      "place_ids": [
+        "grumbach",
+        "wurzbach"
+      ],
+      "page": "82",
+      "quote": "Zu gleicher Zeit wurde auch das Luchsgeschlecht [ausgerottet]",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/82.html",
+      "source_mod": "TLUBN & BUND Projekt 'Luchs Thüringen' (2024/2025)"
+    },
+    {
+      "species_de": "Europäische Wildkatze",
+      "species_en": "European Wildcat",
+      "latin": "Felis silvestris",
+      "status_1870_de": "Bereits vor 1870 vollständig verschwunden („hat schon längst ihr Quartier im Lande verloren“).",
+      "status_1870_en": "Already extirpated well before 1870 ('long since lost its home in the land').",
+      "year_extirpated": null,
+      "year_extirpated_label": "vor 1870",
+      "status_today_de": "Erfolgreiche Rückkehr nach Ostthüringen! Genetische Nachweise (Lockstock-Monitoring BUND/TLUBN) im Thüringer Schiefergebirge, oberen Saaletal und Holzland.",
+      "status_today_en": "Successful return to eastern Thuringia! Genetically confirmed via BUND/TLUBN hair-trap monitoring in the Thuringian Slate Mountains, Upper Saale and Holzland.",
+      "trend": "recovered",
+      "place_ids": [
+        "lobenstein",
+        "saalburg"
+      ],
+      "page": "82",
+      "quote": "Die ächte wilde Katze hat schon längst ihr Quartier im Lande verloren.",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/82.html",
+      "source_mod": "TLUBN & BUND Thüringen Wildkatzen-Monitoring / Wildkatzenwegeplan"
+    },
+    {
+      "species_de": "Europäischer Biber",
+      "species_en": "Eurasian Beaver",
+      "latin": "Castor fiber",
+      "status_1870_de": "In Brückners Fauna 1870 bereits nicht mehr vorhanden (historisch in Thüringen im 18. Jh. ausgerottet).",
+      "status_1870_en": "Already absent from Brückner's 1870 fauna inventory (extirpated in Thuringia during the 18th century).",
+      "year_extirpated": null,
+      "year_extirpated_label": "vor 1870 (18. Jh.)",
+      "status_today_de": "Starke Wiederbesiedlung! Nachgewiesene Reviere an der Weißen Elster (Raum Gera/Wünschendorf) sowie im Saale- und Orlasystem (TLUBN Bibermonitoring).",
+      "status_today_en": "Strong natural recolonisation! Confirmed territories along the Weiße Elster (Gera/Wünschendorf) and the Saale–Orla system (TLUBN Beaver Monitoring).",
+      "trend": "recovered",
+      "place_ids": [
+        "gera",
+        "koestritz",
+        "saalburg"
+      ],
+      "page": "82",
+      "quote": "Fehlt in Brückners Säugetierübersicht (S. 82–83) — Hinweis auf frühe Ausrottung vor 1870.",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/82.html",
+      "source_mod": "TLUBN Kompetenzzentrum Wolf/Biber/Luchs — Bibermonitoring Thüringen"
+    },
+    {
+      "species_de": "Flussperlmuschel",
+      "species_en": "Freshwater Pearl Mussel",
+      "latin": "Margaritifera margaritifera",
+      "status_1870_de": "In der oberen Wisenta früher nicht selten, bis 1870 durch Trockenheit und Gewässerschäden bereits geschwunden.",
+      "status_1870_en": "Formerly not uncommon in the upper Wisenta, already declined by 1870 due to drought and stream degradation.",
+      "year_extirpated": null,
+      "year_extirpated_label": "Rückgang vor 1870 (in TH ausgestorben)",
+      "status_today_de": "In Thüringen ausgestorben (Rote Liste TH: 0); letzte Restbestände im benachbarten bayerischen Frankenwald/Vogtland Gegenstand intensiver EU-Nachzuchtprojekte; oberes Wisentatal heute FFH-Gebiet.",
+      "status_today_en": "Extinct in Thuringia (Red List TH: 0); tiny relict populations survive just across the border in Bavaria/Saxony under intensive EU conservation; upper Wisenta is now an FFH site.",
+      "trend": "still_extinct",
+      "place_ids": [
+        "oberkoskau",
+        "schleiz"
+      ],
+      "page": "89",
+      "quote": "In der oberen Wiesenthal war früher, ehe das Flüsschen durch lange Trockenheit auf eine Reihe fauliger Tümpfel reducirt war, die Flußperlmuschel nicht selten.",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/89.html",
+      "source_mod": "TLUBN Rote Liste Weichtiere Thüringens & BfN FFH-Bericht"
+    },
+    {
+      "species_de": "Auerhuhn & Birkhuhn",
+      "species_en": "Western Capercaillie & Black Grouse",
+      "latin": "Tetrao urogallus / Lyrurus tetrix",
+      "status_1870_de": "1870 noch als seltene Relikte in geringer Zahl im Pöllwitzer Wald und im Frankenwald vorhanden.",
+      "status_1870_en": "Still present in 1870 as rare relicts in small numbers in the Pöllwitz Forest and Franconian Forest.",
+      "year_extirpated": null,
+      "year_extirpated_label": "Relikt 1870; im 20. Jh. lokal erloschen",
+      "status_today_de": "Im Pöllwitzer Wald erloschen; Auerhuhn in Thüringen vom Aussterben bedroht (Rote Liste TH: 1) mit kleinen Schutzprojekten im Thüringer Schiefergebirge/Frankenwald.",
+      "status_today_en": "Extirpated from Pöllwitz Forest; Capercaillie critically endangered in Thuringia (Red List TH: 1) with small recovery efforts in the Slate Mountains/Franconian Forest.",
+      "trend": "declined_further",
+      "place_ids": [
+        "poellwitz",
+        "grumbach"
+      ],
+      "page": "85",
+      "quote": "Auerwild und Birkwild steht noch, freilich in geringer Zahl, im pöllwitzer Walde und im Frankenwald.",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/85.html",
+      "source_mod": "TLUBN Rote Liste Brutvögel Thüringens (2021) & Naturpark Schiefergebirge"
+    },
+    {
+      "species_de": "Uhu",
+      "species_en": "Eurasian Eagle-Owl",
+      "latin": "Bubo bubo",
+      "status_1870_de": "1870 auf einen einzigen bekannten Horst an den Saalefelsen bei Burgk reduziert.",
+      "status_1870_en": "Reduced by 1870 to a single known eyrie on the Saale cliffs near Burgk.",
+      "year_extirpated": null,
+      "year_extirpated_label": "Fast erloschen 1870",
+      "status_today_de": "Starke Erholung! Wieder regelmäßiger Brutvogel an Saale-Steilfelsen (Kobersfelsen, Bleiloch/Hohenwarte), in aufgelassenen Schieferbrüchen (Lehesten/Wurzbach) und im Elstertal.",
+      "status_today_en": "Strong recovery! Regular breeder again on Saale gorge cliffs (Kobersfelsen, Bleiloch/Hohenwarte), former slate quarries (Lehesten/Wurzbach), and the Elster valley.",
+      "trend": "recovered",
+      "place_ids": [
+        "saalburg",
+        "wurzbach"
+      ],
+      "page": "85",
+      "quote": "Der Schuhu (Uhu) horstet nur noch an der Saale bei Burgk.",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/85.html",
+      "source_mod": "TLUBN Rote Liste Brutvögel Thüringens (2021) / VTO"
+    },
+    {
+      "species_de": "Fischotter",
+      "species_en": "Eurasian Otter",
+      "latin": "Lutra lutra",
+      "status_1870_de": "1870 noch verbreitet an Bächen und Flüssen („fehlen nicht“), aber stark verfolgt.",
+      "status_1870_en": "Still present along streams and rivers in 1870 ('not lacking'), though heavily persecuted.",
+      "year_extirpated": null,
+      "year_extirpated_label": "Vorhanden 1870; Bestandstief im 20. Jh.",
+      "status_today_de": "Wieder in Ausbreitung entlang der Weißen Elster, Wisenta, Plothener Teiche und oberen Saale (FFH-Art, TLUBN Fischotter-Monitoring).",
+      "status_today_en": "Expanding again along the Weiße Elster, Wisenta, Plothen ponds and upper Saale (EU Habitats Directive species, TLUBN monitoring).",
+      "trend": "recovered",
+      "place_ids": [
+        "dittersdorf",
+        "saalburg",
+        "gera"
+      ],
+      "page": "82",
+      "quote": "Fischottern und Iltise und dann das kleine und große Wiesel … fehlen nicht.",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/82.html",
+      "source_mod": "TLUBN Fischotter-Monitoring Thüringen / FFH-Bericht"
+    },
+    {
+      "species_de": "Kolkrabe & Schwarzspecht",
+      "species_en": "Common Raven & Black Woodpecker",
+      "latin": "Corvus corax / Dryocopus martius",
+      "status_1870_de": "1870 infolge Waldlichtungen stark zurückgedrängt (Schwarzspecht aus Ernseer Forst verschwunden, Kolkrabe nur noch vereinzelt im Frankenwald).",
+      "status_1870_en": "Severely pushed back by 1870 due to forest clearings (Black Woodpecker gone from Ernsee Forest; Raven only sporadic in the Franconian Forest).",
+      "year_extirpated": null,
+      "year_extirpated_label": "Rückgang vor 1870",
+      "status_today_de": "Beide Arten vollständig erholt und heute wieder flächendeckend in den Wäldern des Geraer Unterlandes, Pöllwitzer Waldes und Schiefergebirges verbreitet (ungefährdet).",
+      "status_today_en": "Both species fully recovered and widespread again across Gera Unterland forests, Pöllwitz Forest, and the Slate Mountains (Least Concern).",
+      "trend": "recovered",
+      "place_ids": [
+        "ernsee",
+        "poellwitz"
+      ],
+      "page": "85",
+      "quote": "der Schwarzspecht, der noch vor Kurzem im ernseer Forst nistete. Kolkraben horsteten vordem im pöllwitzer und neuärgernisser Revier",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/85.html",
+      "source_mod": "TLUBN Rote Liste Brutvögel Thüringens (2021)"
+    },
+    {
+      "species_de": "Wildschwein",
+      "species_en": "Wild Boar",
+      "latin": "Sus scrofa",
+      "status_1870_de": "1647 noch herrschaftliche Abgabe, bis 1870 im Fürstentum weitgehend ausgerottet.",
+      "status_1870_en": "Still paid as feudal game tribute in 1647, largely extirpated across the principality by 1870.",
+      "year_extirpated": 1647,
+      "year_extirpated_label": "nach 1647 / vor 1870",
+      "status_today_de": "Seit dem 20. Jh. wieder flächendeckend und in sehr hohen Bestandsdichten in ganz Ostthüringen verbreitet.",
+      "status_today_en": "Widespread and abundant again across all of eastern Thuringia since the 20th century.",
+      "trend": "recovered",
+      "place_ids": [
+        "schleiz",
+        "gera"
+      ],
+      "page": "83",
+      "quote": "weshalb sie noch 1647 unter die Abgaben an die Herrschaft gezählt wurden",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/83.html",
+      "source_mod": "Thüringer Landesjagdbericht / TLUBN"
+    },
+    {
+      "species_de": "Wisent",
+      "species_en": "European Bison",
+      "latin": "Bison bonasus",
+      "status_1870_de": "Seit dem Mittelalter verschwunden — fortlebend im Flussnamen Wisenta (Wiesenthal) und im Schleizer Stadtwappen.",
+      "status_1870_en": "Extinct since the Middle Ages — commemorated in the Wisenta river name and the Schleiz town coat of arms.",
+      "year_extirpated": null,
+      "year_extirpated_label": "mittelalterlich",
+      "status_today_de": "In Thüringen weiterhin wildlebend ausgestorben (nur Gehegehaltung in Deutschland).",
+      "status_today_en": "Remains extinct in the wild in Thuringia (only captive/semi-wild herds elsewhere in Germany).",
+      "trend": "still_extinct",
+      "place_ids": [
+        "schleiz"
+      ],
+      "page": "83",
+      "quote": "Das im Oberlande einst heimische Wisent (Wisentstier, Auerochs), von dem der Fluß Wiesenthal (richtiger Wisentthal) seinen Namen und die Stadt Schleiz ihr Wappen hat, ist längst verschwunden.",
+      "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/83.html",
+      "source_mod": "BfN Rote Liste Säugetiere Deutschlands (2020)"
+    }
+  ]
+}
